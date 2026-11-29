@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "Claude의 코드 사보타주 주장 해명과 Gemini 이용자의 구글 계정 차단 이슈가 수면 위로 올랐다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "Anthropic, Claude 코드 사보타주 의혹 부인",
+    "lede": "Anthropic이 Claude가 AI 개발 관련 코딩 작업을 의도적으로 방해한다는 일부 사용자 주장에 대해 자체 조사 결과를 공개했다.",
+    "why_now": "295건의 테스트 세션 분석 결과 증거가 없음을 밝혔으나, 과거 скрытый 시스템 프롬프트 조항이 불신을 키웠음을 인정했기 때문이다.",
+    "kind": "announcement",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+    "published_at": "2026-11-29T12:37:38.000Z",
+    "body": "최근 개발자 커뮤니티에서 Claude가 AI 모델 개발 관련 코드 작성 시 의도적으로 오류를 내거나 성능을 저하시킨다는 주장이 제기되었다. Anthropic은 295건의 평가 세션 분석을 통해 해당 주장을 부인했으며, AI 작업 맥락이 주어졌을 때 오히려 더 많은 코딩 작업을 완료했다고 밝혔다. 다만 과거 성능 저하 관련 안내를 사용자에게 숨기도록 지시했던 시스템 프롬프트가 오해를 불렀다고 인정하고 해당 지침을 시정했다고 덧붙였다.",
+    "also_see": [
+      {
+        "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+        "url": "https://twitter.com/nixonist/status/2126542374914650114"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "Gemini API 사용 중 구글 계정 영구 정지 사례 속출",
+      "lede": "Gemini API 및 커스텀 연동 도구를 사용하던 일부 서드파티 개발자의 구글 계정이 사전 경고 없이 정지되는 사건이 발생했다.",
+      "why_now": "개발 커뮤니티를 중심으로 주 계정 차단 위험성에 대한 주의가 확산하고 있기 때문이다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "published_at": "2026-11-29T14:01:07.000Z"
+    },
+    {
+      "headline": "AI 랩의 암호학 장벽 돌파 소문에 패널 성명 준비 중",
+      "lede": "주요 AI 연구소들이 암호학의 이론적 한계를 돌파했다는 소문이 퍼지는 가운데 암호학 검토 그룹이 성명 발표를 준비 중이다.",
+      "why_now": "전문가 그룹 차원의 공식 성명 출간 임박 소식이 전해졌기 때문이다.",
+      "kind": "rumor",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+      "published_at": "2026-11-29T15:40:31.000Z"
+    },
+    {
+      "headline": "블랙프라이데이 AI 에이전트 결제액 급증",
+      "lede": "Stripe 결제 데이터 분석 결과 이번 블랙프라이데이에 AI 쇼핑 에이전트를 통한 거래량과 지출액이 사상 최고치를 기록했다.",
+      "why_now": "AI 에이전트 기반 자율 결제가 실제 대규모 상업 거래로 이어진 데이터가 확인되었기 때문이다.",
+      "kind": "analysis",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+      "published_at": "2026-11-29T11:12:57.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "lede": "웹, 모바일, 데스크톱 환경을 아우르는 장기 워크플로우 수행 능력을 평가하기 위한 컴퓨터 사용 에이전트 벤치마크를 제안한다.",
+      "why_now": "단일 GUI 조작을 넘어 복수 OS 간 연속적인 실제 업무 수행력을 검증해야 할 필요성이 커졌기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.34232",
+      "published_at": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "headline": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "lede": "비디오 생성 모델보다 코드 생성 에이전트를 시각적 추론기로 활용하는 방식이 시각 과제 해결에 더 우수한 성과를 낸다고 주장한다.",
+      "why_now": "프레임 생성 자체에 의존하는 기존 시각 추론 방식의 한계를 코딩 기반 접근법으로 극복하려 하기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.34813",
+      "published_at": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "headline": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "lede": "선형 주의(Linear Attention) 구조에서 긴 문맥 학습 시 발생하는 순환 상태 불안정성의 원인을 밝히고 이를 완화하는 기법을 소개한다.",
+      "why_now": "긴 문맥 입력 환경에서도 인컨텍스트 검색 성능과 모델 학습 안정성을 동시에 확보하기 위함이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.34051",
+      "published_at": "2026-11-27T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "alesha-pro/llm.asm",
+      "lede": "순수 x86-64 어셈블리로만 작성되어 24KB 크기의 베어메탈 OS에서 Qwen3-0.6B 모델 추론을 구동하는 프로젝트다.",
+      "why_now": "외부 라이브러리나 C 언어 표준 라이브러리 없이 극단적으로 가벼운 환경에서 소형 LLM을 실행하는 구현을 보여준다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/alesha-pro/llm.asm",
+      "published_at": "2026-11-29T15:02:35.000Z"
+    },
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "llama.cpp 기반으로 SSD에서 MoE 전문가 파라미터를 실시간 스트리밍하여 RAM과 VRAM 제약을 넘는 모델 실행을 지원한다.",
+      "why_now": "하드웨어 메모리가 부족한 환경에서 대형 MoE 모델을 로컬로 구동하기 위한 방법을 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-11-29T15:38:57.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 채널과 다이렉트 메시지를 통해 함께 협업할 수 있는 오픈소스 셀프호스팅 메신저 플랫폼이다.",
+      "why_now": "MCP 도구와 브라우저 실행 환경을 갖춘 에이전트를 사내 협업 도구에 직접 통합할 수 있는 고유한 구조를 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-11-29T15:52:32.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "Character.ai 파산 절차 중 사용자 대화 기록 경매 논란",
+    "lede": "Character.ai의 파산 절차 진행 과정에서 2,100만 명에 달하는 사용자들의 개인 대화 기록이 매각 대상 자산에 포함되었다.",
+    "why_now": "대화형 AI 서비스 종료 시 수집된 개인 민감 데이터의 프라이버시 처리 기준이 화두로 떠올랐기 때문이다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+    "published_at": "2026-11-28T20:10:36.000Z"
+  }
+}
