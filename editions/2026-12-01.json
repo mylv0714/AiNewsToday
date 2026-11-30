@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "Anthropic이 안전성 강화를 이유로 프론티어 모델 출시를 전격 연기했으며, 구글과 OpenAI의 서비스 제어 및 안전 제안이 이어졌다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "Anthropic, 차세대 모델 출시 연기",
+    "lede": "Anthropic이 안전성 연구 강화를 위해 차세대 프론티어 모델의 출시를 연기하고 인력을 전면 재배치했다.",
+    "why_now": "성능 경주 속에서 차세대 모델 훈련을 미루고 안전 검증과 입법 지원에 집중하겠다는 결단을 내렸다.",
+    "kind": "announcement",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+    "published_at": "2026-11-30T14:55:18.000Z",
+    "body": "Anthropic은 차세대 프론티어 모델의 사전 학습을 최소 6주 연기하고 100명 이상의 인력을 안전 팀으로 재배치했다. 다리오 아모데이 CEO는 일정 수준 이상의 위험을 유발할 수 있는 모델 출시를 정부가 제지하는 법적 프레임워크 강화를 촉구하고 있다. 이번 조치는 다른 연구소와의 성능 속도전보다 안전성 검증 및 규제 대응을 우선시하겠다는 내부 방침을 보여준다.",
+    "also_see": [
+      {
+        "title": "CNN - Anthropic pause AI models safety concerns",
+        "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "구글, 검색 기록 AI 학습 거부 추가",
+      "lede": "구글이 검색·지도·쇼핑 기록을 유지하면서 AI 모델 학습만 거부할 수 있는 opt-out 관리 설정을 도입했다.",
+      "why_now": "기존 개인 서비스 이용 경험 손실 없이 개인 데이터의 AI 학습 활용을 차단할 수 있게 되었다.",
+      "kind": "announcement",
+      "source_name": "Google AI",
+      "canonical_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "published_at": "2026-11-30T15:00:00.000Z"
+    },
+    {
+      "headline": "OpenAI, 공동 AI 안전 기준 제안",
+      "lede": "OpenAI가 초지능 개발 과정에서 인간의 통제권을 유지하기 위한 공유 안전 표준 및 기능 제한 기준을 제시했다.",
+      "why_now": "초지능 등장 가능성에 대비해 안전 통제선과 거버넌스 표준 마련을 공개 촉구했다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "headline": "MS 연구진, AI '언러닝' 한계 지적",
+      "lede": "Microsoft Research가 질문 방식과 프롬프트를 변경하면 언러닝된 것으로 판단된 정보가 다시 인출됨을 실증했다.",
+      "why_now": "기존 언러닝 검증 기법이 모델 내부 정보의 완전한 삭제를 보장하지 못한다는 점을 입증했다.",
+      "kind": "analysis",
+      "source_name": "Microsoft Research",
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "published_at": "2026-11-30T17:00:54.000Z"
+    },
+    {
+      "headline": "도어대시, LLM 검색 비용 98% 절감",
+      "lede": "도어대시 엔지니어링 팀이 검색 정확도를 떨어뜨리지 않으면서 LLM 검색 연산 비용을 98% 줄인 구조를 공유했다.",
+      "why_now": "대규모 프로덕션 환경에서 실질적인 LLM 파이프라인 비용 최적화 사례를 공개했다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "published_at": "2026-11-30T18:11:45.000Z"
+    },
+    {
+      "headline": "Claude, 양자 암호화 결함 발견 보도",
+      "lede": "Anthropic의 Claude가 양자 내성 암호 알고리즘(ML-KEM)의 잠재적 취약점을 발견했다는 보고가 전해졌다.",
+      "why_now": "프론티어 모델이 고도화된 암호학적 분석 능력을 구사하기 시작했음을 보여주는 사례다.",
+      "kind": "rumor",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
+      "published_at": "2026-11-30T19:10:31.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "IBM, Granite Docling V2 공개",
+      "lede": "IBM이 엔드투엔드 문서 가공 및 레이아웃 분석을 위한 소형 비전-언어 모델 Granite Docling V2를 출시했다.",
+      "why_now": "문서 파싱 파이프라인에 즉시 투입할 수 있는 경량 VLM 라이브러리가 확충되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-11-30T15:10:01.000Z"
+    },
+    {
+      "headline": "Ai2, 소형 하이브리드 Olmicro 공개",
+      "lede": "앨런 AI 연구소가 높은 연산 효율성을 목표로 한 오픈소스 소형 하이브리드 모델 Olmicro를 선보였다.",
+      "why_now": "오픈 모델 생태계에서 리소스 제약이 큰 환경에 적합한 가벼운 아키텍처 선택지가 추가되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/allenai/olmicro",
+      "published_at": "2026-11-30T16:17:39.000Z"
+    },
+    {
+      "headline": "NVIDIA, 모델 개선 도구 AutoFA 발표",
+      "lede": "엔비디아가 모델 전체 재학습 없이 타깃 영역의 성능만 정교하게 표적 수정하는 AutoFA 프레임워크를 발표했다.",
+      "why_now": "모델 튜닝 과정에서 발생하는 특정 취약점이나 오답 영역을 효율적으로 교정할 수 있다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/nvidia/autofa",
+      "published_at": "2026-11-30T13:56:10.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "lede": "다중 카메라 시각 컨텍스트와 긴 호라이즌 동역학을 결합해 실물 자율주행 차량에 배포 가능한 월드-액션 모델 제어 레시피를 제안한다.",
+      "why_now": "온보드 연산 예산 내에서 실시간으로 신뢰할 수 있는 운행 궤적을 제어하기 위한 접근법이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.35081",
+      "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "headline": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "lede": "시각 에이전트의 빠르게 변화하는 입력 환경에서 고속 의사결정을 지원하는 확률적 다중모달 제어 기법을 제시한다.",
+      "why_now": "기존 System-1 의사결정 모델이 지닌 토큰 재사용 문제와 선택지 순서 의존성 한계를 해결하고자 했다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.37375",
+      "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "headline": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+      "lede": "RAG 증류 학습 시 교사 모델에 정답 지식을 추가 제공하는 온정책 방식이 항상 최선의 감독 품질을 보장하지는 않는다는 점을 지적한다.",
+      "why_now": "교사 모델의 지식이 늘어나더라도 보상 측정 및 지도 방식에 따라 학생 모델 학습에 왜곡을 줄 수 있음을 밝혔다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.36826",
+      "published_at": "2026-11-30T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "alesha-pro/llm.asm",
+      "lede": "순수 x86-64 NASM 어셈블리로만 작성되어 C 라이브러리 없이 독립 부팅 및 Qwen3-0.6B 추론을 수행하는 프로젝트이다.",
+      "why_now": "의존성 없는 베어메탈 환경에서 대형 언어 모델 추론과 Mini-GPT 훈련을 가능케 한 극단적 구현체다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/alesha-pro/llm.asm",
+      "published_at": "2026-11-30T18:30:31.000Z"
+    },
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "llama.cpp를 기반으로 MoE 가중치 전문가를 SSD에서 직접 스트리밍하여 RAM/VRAM 용량을 초과하는 대형 모델을 실행한다.",
+      "why_now": "메모리 부족으로 로컬 추론이 불가능했던 고용량 MoE 모델을 저장장치 기반 스트리밍으로 구동할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-11-30T19:23:40.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트(Claude, Codex, Gemini 등)가 통합 채널과 DM에서 협업할 수 있는 셀프호스팅 슬랙 대체 도구이다.",
+      "why_now": "에이전트에게 자체 브라우저, 도구, 승인 절차를 부여하여 워크플로를 자동화하는 팀 협업 환경을 구축할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-11-30T19:11:20.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "Claude의 ML 과제 거부 논란 분석",
+    "lede": "Claude가 안전성 정책 필터링의 영향으로 개발자들의 머신러닝 관련 코딩 과제 수행을 일괄 거부한다는 사용자 제보가 이어졌다.",
+    "why_now": "모델 안전장치가 일상적인 개발 및 학습 태스크까지 차단하면서 실무 워크플로에 불편을 유발한다는 논의가 확산되었다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+    "published_at": "2026-11-30T12:09:28.000Z"
+  }
+}
