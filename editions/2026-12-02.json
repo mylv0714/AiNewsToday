@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "OpenAI와 AWS의 협력 확장을 필두로 암 연구 모델 CellGemma와 딥 리서치 에이전트 DR Tulu 2가 함께 공개되었다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "OpenAI와 AWS, 기업용 AI 파트너십 확장",
+    "lede": "OpenAI와 AWS가 re:Invent에서 기업의 사이버 보안 방어 및 생산 환경 적용을 돕기 위해 파트너십을 확장했다.",
+    "why_now": "클라우드 인프라 파트너십 확장을 통해 엔터프라이즈 배포 환경 지원을 본격화했기 때문이다.",
+    "kind": "announcement",
+    "source_name": "OpenAI",
+    "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "published_at": "2026-12-01T16:30:00.000Z",
+    "body": "OpenAI와 AWS는 기업 고객의 데이터 보호 및 보안 강화를 최우선 과제로 내세웠다. 양사는 AWS 인프라 위에서 OpenAI 프론티어 모델을 효율적으로 운용하고 사이버 위협에 대응할 수 있도록 시스템 조율을 강화한다. 이번 발표로 엔터프라이즈 환경에서 보안 요구사항을 충족하며 대규모 AI를 도입하는 사례가 늘어날 것으로 보인다. 구체적인 서비스 기능과 지원 권역은 순차적으로 상세 내용이 공개될 예정이다.",
+    "also_see": []
+  },
+  "overnight": [
+    {
+      "headline": "구글 딥마인드, 암 연구용 CellGemma 공개",
+      "lede": "구글 딥마인드가 세포 반응을 예측해 암 치료 연구를 보조하는 전용 모델 CellGemma를 공개했다.",
+      "why_now": "생물학 데이터 예측 능력을 강화한 전용 모델을 연구진에 제공하기 시작했다.",
+      "kind": "announcement",
+      "source_name": "DeepMind",
+      "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "published_at": "2026-12-01T17:01:46.000Z"
+    },
+    {
+      "headline": "AllenAI, 딥 리서치 에이전트 DR Tulu 2 공개",
+      "lede": "다양한 시뮬레이션 환경에서 학습된 오픈소스 심층 조사 에이전트 DR Tulu 2가 출시되었다.",
+      "why_now": "연구·조사 업무 전용 에이전트 모델의 가중치와 환경이 오픈소스로 제공되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published_at": "2026-12-01T15:56:55.000Z"
+    },
+    {
+      "headline": "NVIDIA, 모델 위험 평가 Model Risk Bench 발표",
+      "lede": "NVIDIA가 마이크로소프트 등과 함께 AI 모델의 안전 위험을 평가하는 스위트를 출시했다.",
+      "why_now": "에이전트 배포 시 고려해야 할 위험 측정 프레임워크가 오픈 프레임워크로 공유되었다.",
+      "kind": "release",
+      "source_name": "NVIDIA",
+      "canonical_url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+      "published_at": "2026-12-01T10:00:04.000Z"
+    },
+    {
+      "headline": "MS 연구진, AI 망각 학습의 유출 가능성 발표",
+      "lede": "표준 검사를 통과한 망각 학습 모델도 특정 프롬프트를 사용하면 정보가 복원될 수 있음을 밝혔다.",
+      "why_now": "AI 개인정보 삭제 및 망각 학습 기술의 실질적 한계가 논문으로 검증되었다.",
+      "kind": "analysis",
+      "source_name": "Microsoft Research",
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "published_at": "2026-11-30T17:00:54.000Z"
+    },
+    {
+      "headline": "구글 검색, AI 데이터 학습 제외 옵션 도입",
+      "lede": "구글이 검색 및 지도 기록을 보존하면서 AI 모델 학습 데이터 활용만 차단하는 설정을 배포했다.",
+      "why_now": "사용자 데이터에 대한 개인정보 선택권과 옵트아웃 기능이 강화되었다.",
+      "kind": "announcement",
+      "source_name": "Google AI",
+      "canonical_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "published_at": "2026-11-30T15:00:00.000Z"
+    },
+    {
+      "headline": "Hetzner, 오픈소스 모델용 추론 API 서비스 개시",
+      "lede": "호스팅 제공업체 Hetzner가 오픈소스 LLM을 빠르게 호출할 수 있는 추론 API를 출시했다.",
+      "why_now": "데이터센터 인프라 기반의 가성비 높은 추론 파이프라인 선택지가 추가되었다.",
+      "kind": "release",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.hetzner.com/ai/inference-api",
+      "published_at": "2026-12-01T08:51:47.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "IBM Granite Docling V2 공개",
+      "lede": "문서 구조화 및 텍스트 추출을 엔드투엔드로 수행하는 소형 비전-언어 모델 Granite Docling V2가 배포되었다.",
+      "why_now": "다양한 문서 양식을 변환하는 오픈소스 경량 모델 라인업이 업그레이드되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-11-30T15:10:01.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "When Does Temporal Grounding Help Video Reasoning?",
+      "lede": "비디오 질문 답변 모델에서 비디오 구간을 먼저 예측하는 단계가 실제 추론 정확도 향상에 미치는 의존성을 측정하는 벤치마크를 제시한다.",
+      "why_now": "시간적 근거 제시가 실제 영상 추론 성능에 기여하는지 검증하는 구체적 지표가 부재했기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.37452",
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "headline": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "lede": "인과적 비디오 확산 모델이 연속 텍스트 지시문 입력 시 발생하는 어색한 장면 전환과 반복 문제를 해결하기 위해 의미적 추론 및 계획 구조를 도입한다.",
+      "why_now": "스트리밍 대화형 비디오 생성 시 장기 시점의 일관성을 유지하는 제어 방식이 부족하기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.41909",
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "headline": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+      "lede": "외부 비전 엔코더 없이 Diffusion Transformer 자체의 감독 신호를 활용해 잠재 공간을 최적화하고 VAE를 미세조정하는 방식을 제안한다.",
+      "why_now": "생성적 잠재 디퓨전 모델 학습 시 별도 표상 모델 의존도를 낮추기 위해서다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2611.41506",
+      "published_at": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "RunanywhereAI/trnrt",
+      "lede": "AWS Trainium 인프라에서 1M 토큰 컨텍스트와 NKI 커널을 지원하는 오픈소스 LLM 추론 엔진이다.",
+      "why_now": "Trainium 가속기 기반 대규모 컨텍스트 추론 성능 개선 코드가 공개되었다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/RunanywhereAI/trnrt",
+      "published_at": "2026-12-01T19:59:51.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "인간 팀원과 Claude·ChatGPT 등 AI 에이전트가 단일 채널에서 협업할 수 있는 AGPL 라이선스 기반 셀프호스팅 플랫폼이다.",
+      "why_now": "MCP 도구 및 컴퓨터 제어 권한을 통합한 에이전트 채팅 환경 코드가 업로드되었다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-01T19:56:07.000Z"
+    },
+    {
+      "headline": "devswha/ovis",
+      "lede": "Claude Code와 원격 터미널 세션을 웹 브라우저 및 모바일에서 제어할 수 있는 오픈소스 UI이다.",
+      "why_now": "외부 터미널 및 멀티 에이전트 세션의 원격 모니터링 UI가 배포되었다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/devswha/ovis",
+      "published_at": "2026-12-01T20:08:36.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "영국 AI 안전 연구소, 자동화 모델 개발 위험 경고",
+    "lede": "연구용 에이전트 투입으로 AI 모델 자체 개발 속도가 평가 및 방어 체계 수립 속도를 앞서고 있다고 분석했다.",
+    "why_now": "에이전트 기반 자율 개발 비용이 점차 늘어나는 상황에서 정책적 가이드라인 요구가 등장했다.",
+    "kind": "analysis",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards",
+    "published_at": "2026-12-01T19:57:20.000Z"
+  }
+}
