@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "오픈 에이전트와 웹 자동화를 위한 프레임워크 발표가 이어지고 대형 하드웨어 출시 소식이 전해졌다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "오픈 비주얼 웹 에이전트 MolmoWeb 2 공개",
+    "lede": "AllenAI가 강화학습을 결합해 성능을 높인 오픈 비주얼 웹 에이전트 MolmoWeb 2를 허깅페이스 블로그를 통해 공개했다.",
+    "why_now": "웹 태스크를 수행하는 에이전트 모델의 오픈소스 생태계 확장과 강화학습 적용 사례를 보여주기 때문이다.",
+    "kind": "announcement",
+    "source_name": "Hugging Face",
+    "canonical_url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "published_at": "2026-12-02T15:59:23.000Z",
+    "body": "MolmoWeb 2는 시각적 웹 에이전트의 성능을 끌어올리기 위해 강화학습 방식을 도입한 오픈소스 모델이다. 복잡한 브라우저 상호작용과 시각 정보 처리가 필요한 작업에서 향상된 동작을 보인다. 오픈 AI 연구 커뮤니티가 실무 환경에서 웹 에이전트를 테스트하고 확장하는 데 직접적인 기준점이 될 수 있다. 모델 가중치와 관련 기술 상세 내용은 허깅페이스를 통해 제공된다.",
+    "also_see": []
+  },
+  "overnight": [
+    {
+      "headline": "OpenAI, 전 세계 ChatGPT Plus에 Dots 에이전트 확대",
+      "lede": "OpenAI가 일상 업무와 앱 연동을 지원하는 능동형 AI 에이전트 'Dots'를 전 세계 ChatGPT Plus 사용자에게 공식 배포했다.",
+      "why_now": "핵심 AI 서비스가 대화형 인터페이스를 넘어 상시 작동하는 에이전트 형태로 확장되고 있음을 보여주기 때문이다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "headline": "구글 딥마인드 Cellgemma 공개",
+      "lede": "구글 딥마인드가 Gemma 4를 기반으로 약 5억 6,400만 개의 세포 상태 데이터를 학습해 세포 반응을 예측하는 Cellgemma를 발표했다.",
+      "why_now": "단일 GPU에서 실행 가능한 생명과학용 오픈 모델이 공개되며 암 연구 등 실제 의료 분야 적용이 가까워졌기 때문이다.",
+      "kind": "announcement",
+      "source_name": "DeepMind",
+      "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "published_at": "2026-12-01T17:01:46.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "SSD 스트리밍 MoE 실행 도구 inferssd",
+      "lede": "llama.cpp 기반으로 SSD에서 MoE 전문가 모델을 스트리밍하여 RAM/VRAM 용량을 초과하는 모델을 구동하는 도구가 공개됐다.",
+      "why_now": "대형 모델을 로컬 하드웨어에서 실행할 때 메모리 병목을 우회하는 실용적 대안을 제시하기 때문이다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-02T16:45:03.000Z"
+    },
+    {
+      "headline": "클라우드 에이전트 샌드박스 cloudroom",
+      "lede": "Claude Code, Codex, Pi 등의 코딩 에이전트를 격리된 샌드박스에서 실행하고 로컬과 클라우드 간 세션을 이동하는 도구가 나왔다.",
+      "why_now": "개발 에이전트의 실행 환경을 클라우드로 확장하려는 개발자 수요를 직접 겨냥하기 때문이다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/davidondrej/cloudroom",
+      "published_at": "2026-12-02T12:44:24.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "lede": "핸드메이드 프롬프트나 도구 제한 등 하드코딩된 규칙이 범용 에이전트 방식에 의해 한계를 맞이하고 있음을 분석한 논문이다.",
+      "why_now": "에이전트 아키텍처 설계에서 수동 설정의 유효성에 대한 근본적인 의문을 제기하기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.02442",
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "headline": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency",
+      "lede": "인터랙티브 비디오 월드 모델에서 공간 및 장기 일관성을 유지하기 위해 강화학습 사후 학습 프레임워크를 제안하는 논문이다.",
+      "why_now": "시뮬레이션과 월드 모델의 물리적·공간적 정확도를 높이는 최근 연구 흐름을 보여주기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.02452",
+      "published_at": "2026-12-02T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "agentes-chat: 팀 협업을 위한 오픈소스 슬랙 대안",
+      "lede": "인간 팀원과 Claude, ChatGPT, Gemini 등 AI 에이전트가 채널과 DM에서 함께 일할 수 있는 자체 호스팅형 협업 플랫폼이다.",
+      "why_now": "업무용 메신저 내에 에이전트를 직접 내장해 협업하려는 오픈소스 구현 사례이기 때문이다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-02T16:27:29.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "EVA-Bench Goes Multilingual: 다국어 평가의 이면",
+    "lede": "영어 중심 벤치마크 점수가 드러내지 않는 다국어 환경에서의 모델 성능 격차를 분석한 허깅페이스 블로그 글이다.",
+    "why_now": "글로벌 배포 시 언어별 실질 성능을 검증하는 기준에 대한 시각을 넓혀주기 때문이다.",
+    "kind": "analysis",
+    "source_name": "Hugging Face",
+    "canonical_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "published_at": "2026-12-02T15:06:47.000Z"
+  }
+}
