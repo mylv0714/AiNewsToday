@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "Qwen 4 온디바이스 모델 공개와 함께 Gemini API의 동적 프롬프트 변경 기능 지원 및 주요 기관의 양자 후 암호화 전환 경고가 이어졌다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "Qwen 4 온디바이스 모델 공개",
+    "lede": "알리바바가 온디바이스 환경에서 작동하도록 최적화된 Qwen 4 모델 라인업을 Hugging Face에 배포했다.",
+    "why_now": "엣지 디바이스와 모바일 환경에서 직접 실행할 수 있는 최신 가중치가 릴리스되었다.",
+    "kind": "release",
+    "source_name": "Hugging Face",
+    "canonical_url": "https://huggingface.co/blog/qwen4",
+    "published_at": "2026-12-04T00:00:00.000Z",
+    "body": "Qwen 4는 경량화와 효율성을 최우선으로 설계되어 스마트폰과 엣지 장비에서도 호스트 서버 없이 로컬 인퍼런스를 수행한다. 비전과 언어 이해 능력을 소형 모델 크기 내에 압축하여 로컬 에이전트 구동을 용이하게 만든다. 메모리 대역폭이 제한된 기기에서도 높은 토큰 처리 속도를 유지할 수 있도록 구조적 개선이 이루어졌다. 다만 리소스가 극도로 제한된 하드웨어에서는 모듈 양자화 수준에 따른 지능 저하를 고려해야 한다.",
+    "also_see": []
+  },
+  "overnight": [
+    {
+      "headline": "Gemini API 대화 중 지침 변경 지원",
+      "lede": "Google이 Gemini API에서 기존 프롬프트 캐시를 유지한 채 대화 도중 시스템 지침과 도구를 수정하는 기능을 추가했다.",
+      "why_now": "세션을 처음부터 다시 시작하지 않고도 캐시 비용을 아끼며 에이전트의 동작 방식을 동적으로 제어할 수 있다.",
+      "kind": "announcement",
+      "source_name": "Google AI",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "published_at": "2026-12-03T18:00:00.000Z"
+    },
+    {
+      "headline": "Molmo 3 3D 공간 이해 VLM 공개",
+      "lede": "AllenAI가 3D 공간 인지 및 그래운딩 능력을 추가한 오픈 비전-언어 모델 Molmo 3를 공개했다.",
+      "why_now": "오픈소스 VLM 영역에서 평면 이미지를 넘어 3D 입체 구조 파악이 가능한 가중치가 정식 공개되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/allenai/molmo3",
+      "published_at": "2026-12-03T15:55:32.000Z"
+    },
+    {
+      "headline": "OpenAI의 모델 정렬 측정 방식 공개",
+      "lede": "OpenAI가 정적 평가와 학습·배포 모니터링, 적대적 감사를 결합한 모델 정렬(Alignment) 측정 체계를 공개했다.",
+      "why_now": "프론티어 모델의 안전성과 정렬 상태를 판정하는 내부 프로세스의 한계점과 평가 기준이 명시되었다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/how-we-measure-alignment",
+      "published_at": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "headline": "양자 후 암호화 긴급 전환 성명",
+      "lede": "Anthropic, OpenAI, Google 등이 연합하여 AI 능력 확장에 대응하기 위한 양자 후 암호화(PQC) 도입을 촉구했다.",
+      "why_now": "내부 비공개 AI 연구 결과에 기반해 기존 암호화 프레임워크 전면 개편의 필요성이 공론화되었다.",
+      "kind": "announcement",
+      "source_name": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-02T00:00:00.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "lede": "도시 환경 내 시나리오에 맞춰 필요한 관측 위치와 고도를 에이전트가 스스로 판단하여 시뮬레이션하는 월드 모델 연구다.",
+      "why_now": "지상 시점부터 상공 시점까지 도시 규모의 복합적인 환경 변화를 능동적으로 렌더링하는 기법을 제시한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.05086",
+      "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "headline": "Agentic Geometric Perception",
+      "lede": "고정된 절차 대신 도구를 동적으로 조합하고 결과를 검증하며 야외 영상의 3D 구조를 복원하는 에이전트형 지각 구조를 다룬다.",
+      "why_now": "기존 시각 알고리즘의 한계를 멀티스텝 에이전트의 도구 활용 능력으로 해결하려는 시도다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.06322",
+      "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "headline": "Grounded Policy Learning for Computer Use Agents",
+      "lede": "컴퓨터 제어 에이전트가 화면 상태에 근거하지 않은 유효 동작을 임의로 수행하는 문제를 막기 위한 그래운딩 정책 학습 방식을 다룬다.",
+      "why_now": "긴 데스크톱 작업 과정에서 일어나는 에이전트의 환각적 조작 행위를 줄이는 강화 기법이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.04357",
+      "published_at": "2026-12-04T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "llama.cpp를 기반으로 SSD에서 MoE 전문가 레이어를 실시간 스트리밍하여 RAM이나 VRAM 용량을 초과하는 대형 모델을 실행한다.",
+      "why_now": "하드웨어 메모리가 적은 환경에서도 대규모 MoE 모델을 로컬에서 작동시킬 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-04T15:13:22.000Z"
+    },
+    {
+      "headline": "RustingStudio/RustingStrata",
+      "lede": "순수 Rust로 개발되어 CUDA 및 Vulkan 환경에서 GGUF 모델과 MTP 드래프트를 지원하는 인퍼런스 엔진이다.",
+      "why_now": "VRAM 용량을 넘어서는 대형 모델 구동 시 llama.cpp 대비 높은 초당 토큰 생성 속도를 보인다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/RustingStudio/RustingStrata",
+      "published_at": "2026-12-04T14:19:04.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 전용 채널 및 DM에서 함께 소통하고 작업을 수행하는 셀프호스팅 메신저 플랫폼이다.",
+      "why_now": "Claude, ChatGPT, Gemini 등의 에이전트에 MCP 도구 및 컴퓨터 조작 권한을 부여해 커뮤니케이션 채널에 바로 내장할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-04T15:18:57.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "생성형 AI 시대의 지적 부채 분석",
+    "lede": "생성형 AI가 작성한 코드와 지식이 빠르게 축적되면서 내부 원리를 파악하지 못한 채 운용하는 '지적 부채' 현상을 조명한다.",
+    "why_now": "소프트웨어 작성 속도가 급격히 올라간 이후 직면하게 되는 기술적·이해적 부채에 대한 고찰이다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "published_at": "2026-12-04T07:24:44.000Z"
+  }
+}
