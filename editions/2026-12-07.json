@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "OpenAI와 Anthropic이 차세대 모델 암호 해독 우려에 관한 공동 성명을 내놓았습니다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "OpenAI·Anthropic, 양자 암호 전환 촉구 성명 발표",
+    "lede": "미공개 모델 테스트 중 기존 암호화 체계의 약점을 발견해 NIST 후속 양자 암호 표준 채택을 조속히 추진할 것을 공동 제안했다.",
+    "why_now": "양대 프론티어 AI 연구소가 미공개 차세대 모델의 암호 해독 가능성을 경고하며 공공 보안 표준 전환을 요구했기 때문이다.",
+    "kind": "announcement",
+    "source_name": "OpenAI",
+    "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published_at": "2026-12-05T09:00:00.000Z",
+    "body": "OpenAI와 Anthropic은 미공개 모델을 테스트하는 과정에서 현재 온라인에 쓰이는 일부 암호화 방식의 약점을 각각 독립적으로 발견했다. 양사는 NIST의 양자 후 암호화(Post-Quantum Cryptography) 표준은 이번 약점에 영향받지 않는다며 산업계와 정부의 빠른 가이드라인 수용을 지원하겠다고 밝혔다. 첨단 모델의 연산 능력 확장이 암호 보안 시스템에 미칠 파급력을 두고 두 주요 플레이어가 공조에 나선 첫 사례다.",
+    "also_see": [
+      {
+        "title": "Anthropic 공동 성명 발표",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "OpenAI, 캘리포니아 공공 기관 대상 ChatGPT 할인",
+      "lede": "캘리포니아주 및 지방 정부 기관에 ChatGPT Enterprise 월 플랫폼 수수료를 면제하고 사용료를 50% 할인한다.",
+      "why_now": "공공 부문 AI 도입을 늘리기 위해 주 정부 차원의 전용 가격 정책을 발표했다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "2026-12-04T16:00:00.000Z"
+    },
+    {
+      "headline": "클레이 수학연구소, AI 증명 상금 지급 조건 명시",
+      "lede": "Anthropic 연구원의 리만 가설 Formal 증명을 평가하면서도 인간 수학자의 완벽한 이해가 수반되어야 상금을 집행하겠다고 밝혔다.",
+      "why_now": "AI가 제시한 난제 증명 검증 과정에서 클레이 연구소가 공식적 검토 기준을 정리했기 때문이다.",
+      "kind": "analysis",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
+      "published_at": "2026-12-06T13:00:23.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "clipy-recorder/clipy",
+      "lede": "화면과 음성을 녹화해 Claude Code, Codex, Cursor 등 에이전트에 스크립트와 캡처 이미지를 전달하는 에이전트 전용 녹화 도구다.",
+      "why_now": "개발 에이전트에 시각적 및 맥락적 데이터를 손쉽게 입력하는 오픈소스 유틸리티가 공개되었다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/clipy-recorder/clipy",
+      "published_at": "2026-12-06T13:00:01.000Z"
+    },
+    {
+      "headline": "ovis-sh/ovis",
+      "lede": "데스크톱, 모바일, 브라우저에서 터미널 기반 코딩 에이전트의 구동 상태를 모니터링하고 응답할 수 있게 돕는 앱이다.",
+      "why_now": "Claude Code나 Codex 등 CLI 에이전트 조작을 원격 원터치 환경으로 확장했다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/ovis-sh/ovis",
+      "published_at": "2026-12-06T14:37:07.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "lede": "재학습 과정 없이 선형 변환만으로 서로 다른 LLM 간 내부 표현과 저장된 지식을 상호 교환할 수 있음을 증명했다.",
+      "why_now": "서로 다르게 훈련된 언어 모델들이 공통된 개념 표현 공간을 공유한다는 실증적 근거를 제시했다.",
+      "kind": "paper",
+      "source_name": "Hacker News",
+      "canonical_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "published_at": "2026-12-06T02:30:00.000Z"
+    },
+    {
+      "headline": "Agentic Geometric Perception",
+      "lede": "고정된 파이프라인 대신 도구를 동적으로 조합하고 검증하는 에이전트 추론 방식을 적용해 3D 구조 인식 정밀도를 높였다.",
+      "why_now": "복잡한 비전 인식 과제를 멀티스텝 에이전트 재귀 추론 구조로 전환하려는 시도다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.06322",
+      "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "headline": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "lede": "행동 기반 비디오 생성과 오디오-비주얼 모델을 연동하여 인과관계가 깨지지 않는 물리 시뮬레이션 월드 모델을 구축했다.",
+      "why_now": "단순 시각적 렌더링을 넘어 행동과 물리적 결과 간 인과 연속성을 높인 월드 모델이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.05986",
+      "published_at": "2026-12-04T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "RustingStudio/RustingStrata",
+      "lede": "VRAM 용량을 초과하는 GGUF 모델을 CUDA 및 Vulkan 환경에서 빠르게 구동하는 순수 Rust 기반 추론 엔진이다.",
+      "why_now": "llama.cpp 대비 높은 처리 속도와 MTP 드래프트 디코딩을 지원하는 Rust 기반 로컬 런타임이다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/RustingStudio/RustingStrata",
+      "published_at": "2026-12-06T15:47:01.000Z"
+    },
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "SSD에서 MoE 전문가 레이어를 실시간으로 스트리밍하여 RAM이나 VRAM 한계를 뛰어넘는 대형 모델 구동 라이브러리다.",
+      "why_now": "llama.cpp를 확장해 메모리 제약이 큰 환경에서 초대형 MoE 모델 실행 방안을 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-06T15:37:23.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 채널과 DM에서 협업할 수 있는 오픈소스 셀프호스팅 슬랙 대체재다.",
+      "why_now": "Claude, ChatGPT, Gemini 및 MCP 도구를 지원하고 개별 메모리와 승인 절차를 갖춘 인터페이스를 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-06T15:57:15.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "LLM UI 안티패턴과 개선 방안 정리",
+    "lede": "사용자 경험을 떨어뜨리는 인터페이스 설계 오류를 나열하고 에이전트 및 LLM 제품 개발 시 피해야 할 체크리스트를 정리했다.",
+    "why_now": "AI 앱 제품화 시 반복되는 UI 설계 문제점과 가이드를 요약해 개발자 커뮤니티에서 관심받고 있다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "published_at": "2026-12-06T13:36:11.000Z"
+  }
+}
