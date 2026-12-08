@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "구글의 이미지 모델 Nano Banana 3 공개와 엔비디아·퍼플렉시티의 온디바이스 에이전트 협력이 주요 소식이다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "구글, 이미지 모델 Nano Banana 3 공개",
+    "lede": "구글과 딥마인드가 정교한 단계별 편집과 투명 배경 생성을 지원하는 이미지 생성 모델 Nano Banana 3를 구글 검색 등에 통합했다.",
+    "why_now": "구글 검색 내 직접 이미지 편집 기능과 함께 딥마인드의 최신 시각 생성 모델이 공식 출시되었다.",
+    "kind": "announcement",
+    "source_name": "DeepMind",
+    "canonical_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "published_at": "2026-12-08T14:20:38.000Z",
+    "body": "구글과 딥마인드가 자사 이미지 생성 및 편집 기술을 담은 Nano Banana 3 모델을 발표했다. 이번 모델은 구글 검색(Search) 서비스에 직접 적용되어 이용자가 검색 창 안에서 정교한 단계별 편집과 투명 배경 생성을 바로 실행할 수 있도록 지원한다. 구글은 해당 모델을 자사 라인업 중 가장 높은 제어 성능을 갖춘 이미지 모델로 소개했다.",
+    "also_see": [
+      {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "퍼플렉시티, 엔비디아 기반 로컬 에이전트 구축",
+      "lede": "퍼플렉시티가 엔비디아 가속 컴퓨팅과 Nemotron 오픈 모델을 활용해 사용자 기기에서 작동하는 Perplexity Computer 플랫폼을 선보였다.",
+      "why_now": "클라우드 중심 검색 에이전트를 온디바이스 및 기업 내부 지식망으로 확장하는 사례를 엔비디아가 발표했다.",
+      "kind": "announcement",
+      "source_name": "NVIDIA",
+      "canonical_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "published_at": "2026-12-08T16:12:03.000Z"
+    },
+    {
+      "headline": "허깅페이스, 양자 후 암호 SSH 도입",
+      "lede": "허깅페이스가 플랫폼 보안 강화를 위해 양자 컴퓨터 공격 시도를 방어하는 양자 후 암호(Post-quantum) SSH 프로토콜 지원을 시작했다.",
+      "why_now": "개발 플랫폼 인프라에 양자 방어 암호 체계가 본격 적용되기 시작했다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "published_at": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "headline": "앤트로픽, 11억 파운드 합의금 지급 시작",
+      "lede": "앤트로픽이 저작권 침해 관련 합의에 따라 룸스버리 등 출판사 측에 11억 파운드 규모 배상금 중 1차 분을 납부했다.",
+      "why_now": "AI 모델 학습 데이터를 둘러싼 대형 법적 분쟁의 합의 집행이 구체적 단계에 진입했다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "published_at": "2026-12-08T15:34:23.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "Hugging Face Harness Adapters 지원",
+      "lede": "허깅페이스가 어댑터(Adapter) 기반 파인튜닝 모델의 표준화된 평가와 적용을 위한 Harness Adapters 프레임워크를 공개했다.",
+      "why_now": "경량 파인튜닝 모델의 평가 체계를 단순화하는 오픈소스 도구가 출시되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published_at": "2026-12-07T00:00:00.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "lede": "실제 도시의 도로 뷰뿐만 아니라 신호 변화, 교통 흐름, 운전자 반응을 통합 모형화하는 자율주행 월드 모델을 제시한다.",
+      "why_now": "기존 정적 시각 정보 기반 생성이 구현하지 못하던 도시 교통 동역학 상호작용을 다룬다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.11222",
+      "published_at": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "headline": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "lede": "동일 가중치 블록을 순환 적용하는 Looped Transformer의 디코딩 지연 시간을 공격적 투기적 디코딩으로 단축한다.",
+      "why_now": "소형 순환 트랜스포머의 구조적 추론 속도 한계를 극복하는 기법을 소개한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.11533",
+      "published_at": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "headline": "ManyUp: Multi-View Any Feature Upsampling",
+      "lede": "2D 비전 기초 모델의 특징을 3D 지오메트리에 투영할 때 발생하는 거친 패치 해상도와 시점 간 불일치 문제를 다중 시점 피처 업샘플링으로 해결한다.",
+      "why_now": "3D 장면 이해에서 2D 대표 기초 모델 특징의 해상도 손실 문제를 극복하고자 한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.10935",
+      "published_at": "2026-12-08T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "ovis-sh/ovis",
+      "lede": "로컬 환경에서 작동하는 Claude Code, Codex 등 코딩 에이전트를 모바일과 브라우저에서 모니터링하고 제어할 수 있는 인터페이스다.",
+      "why_now": "개발자의 로컬 에이전트 연동 및 원격 관리 요구를 해소한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/ovis-sh/ovis",
+      "published_at": "2026-12-08T19:06:55.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 채널과 DM에서 권한 및 MCP 도구를 공유하며 함께 협업하는 셀프호스팅 메신저 플랫폼이다.",
+      "why_now": "에이전트를 조직 소통 환경에 직접 배치하는 오픈소스 인프라를 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-08T19:05:27.000Z"
+    },
+    {
+      "headline": "kubai087/kubai-icons",
+      "lede": "코딩 에이전트가 UI 개발 시 일관된 스타일의 애니메이션 아이콘을 생성·삽입할 수 있도록 돕는 5,300개 규모의 라이브러리 스킬이다.",
+      "why_now": "에이전트 중심 개발 흐름에 맞춘 디자인 자산 공급 도구다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/kubai087/kubai-icons",
+      "published_at": "2026-12-08T19:01:28.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "도널드 커누스의 Claude 활용 강연 회고",
+    "lede": "컴퓨터 과학자 도널드 커누스가 프로그래밍 언어 분석 및 알고리즘 검증 과정에 Claude를 도입한 경험과 통찰을 다룬다.",
+    "why_now": "전통 알고리즘 거장의 시각에서 현재 LLM 에이전트의 실용적 가치를 살펴본다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "published_at": "2026-12-08T14:48:53.000Z"
+  }
+}
