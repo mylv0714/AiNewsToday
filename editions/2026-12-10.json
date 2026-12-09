@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "Google의 이미지 모델 Nano Banana 3 발표와 Anthropic의 암호 연구 제한 정책 업데이트가 주요 소식이다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "Google, 이미지 모델 Nano Banana 3 공개",
+    "lede": "구글이 단계별 레이어 편집과 투명 배경을 지원하는 신규 이미지 모델 Nano Banana 3를 발표했다.",
+    "why_now": "구글 검색 및 공식 블로그를 통해 신규 모델 출시와 주요 서비스 적용이 발표되었다.",
+    "kind": "announcement",
+    "source_name": "DeepMind",
+    "canonical_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "published_at": "2026-12-08T14:20:38.000Z",
+    "body": "Nano Banana 3는 완료된 결과물을 최대 6개 레이어로 자동 분리하며 SVG 형식 내보내기와 정밀한 단계별 수정을 지원한다. 구글 검색 내 생성 도구를 비롯해 주요 제품군과 에디터 소프트웨어에 순차 도입될 예정이다. 텍스트 프롬프트 중심의 단발성 생성을 넘어 작업 레이어 분리와 그래픽 디자인 워크플로우 직접 통합에 초점을 맞추었다.",
+    "also_see": [
+      {
+        "title": "Create and edit images in Search with Nano Banana 3",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "Anthropic, 모델 이용 정책서 암호 해독 금지",
+      "lede": "Anthropic이 Claude 등 자사 모델을 사용해 암호 체계를 해독하거나 관련 연구를 수행하는 행위를 이용 정책으로 금지했다.",
+      "why_now": "공식 웹사이트의 서비스 사용 정책(AUP) 개정이 적용되었다.",
+      "kind": "announcement",
+      "source_name": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/legal/aup",
+      "published_at": "2026-12-09T06:18:25.000Z"
+    },
+    {
+      "headline": "OpenAI, Codex 기반 보안 취약점 대응 기법 공유",
+      "lede": "OpenAI가 소프트웨어 제품 전반의 취약점 평가 및 방어 테스트에 Codex를 활용하는 내부 보안 프로세스를 공유했다.",
+      "why_now": "OpenAI 공식 블로그에 AI 기반 취약점 대응 보고서가 게시되었다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published_at": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "headline": "Hugging Face, Agent 메모리 평가 recall-eval 공개",
+      "lede": "Hugging Face가 AI 에이전트의 메모리 검색 능력을 평가하는 전용 벤치마크 recall-eval을 출시했다.",
+      "why_now": "Hugging Face 공식 블로그에 기술 소개글이 게시되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/recall-eval",
+      "published_at": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "headline": "Perplexity Computer, NVIDIA 가속 연동 발표",
+      "lede": "Perplexity가 로컬 컴퓨팅 환경에서 Nemotron 모델과 NVIDIA 가속 기법을 활용하는 에이전트 플랫폼 Perplexity Computer를 공개했다.",
+      "why_now": "NVIDIA 파트너십 블로그를 통해 연동 소식이 게시되었다.",
+      "kind": "announcement",
+      "source_name": "NVIDIA",
+      "canonical_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "published_at": "2026-12-08T16:12:03.000Z"
+    },
+    {
+      "headline": "Allen AI, 논문 임베딩 모델 SPECTER3 출시",
+      "lede": "Allen Institute for AI가 과학 학술 논문 검색 및 특허 정밀 조사를 위해 훈련된 임베딩 모델 SPECTER3를 공개했다.",
+      "why_now": "Hugging Face 블로그를 통해 공개 릴리스되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/allenai/specter3",
+      "published_at": "2026-12-08T20:06:21.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "lede": "코딩 에이전트의 실행 하네스 구성 요소가 에이전트 성능과 비용에 미치는 영향력을 모델 단독 성능과 분리하여 체계적으로 분석했다.",
+      "why_now": "에이전트 프레임워크 선택이 실질 성공률에 미치는 정량 평가 연구로 제출되었다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.05657",
+      "published_at": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "headline": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "lede": "모델이 자체 커널과 런타임을 반복 수정할 때 발생하는 수치 오류를 차단하고 검증하는 인프라 제어 프레임워크를 제안한다.",
+      "why_now": "자기 개선형 에이전트의 인프라 오염 방지 및 검증 방안을 제시한 논문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.11567",
+      "published_at": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "headline": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "lede": "온정책 셀프 디스틸레이션에서 교사와 학생 간 로그 확률 격차 확대로 발생하는 학습 불안정을 탐색 보정을 통해 해결한다.",
+      "why_now": "LLM 자가 증폭(self-distillation) 기법의 학습 안정화 핵심 메커니즘을 다룬 최신 연구다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.09310",
+      "published_at": "2026-12-09T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "llama.cpp 상에서 MoE 전문가 가중치를 SSD에서 실시간 스트리밍하여 RAM이나 VRAM 크기를 초과하는 대형 모델을 구동하는 추론 엔진이다.",
+      "why_now": "메모리 한계를 넘어선 저비용 모델 추론 요구에 대응해 오픈소스로 공개되었다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-09T12:53:39.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "MCP 도구와 브라우저 제어 권한을 가진 AI 에이전트들이 채널에서 사람들과 함께 직접 협업하는 오픈소스 셀프호스팅 슬랙 대체재다.",
+      "why_now": "에이전트 중심의 팀 협업 환경 구축 프로젝트로 코드베이스가 공개되었다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-09T15:42:44.000Z"
+    },
+    {
+      "headline": "davidondrej/cloudroom",
+      "lede": "Claude Code, Codex 등을 샌드박스 내부에서 실행하고 로컬 환경과 클라우드 간 실시간 세션을 전환해주는 에이전트 실행 도구다.",
+      "why_now": "격리된 에이전트 세션 이관 및 클라우드 연동 요구에 맞춰 공개되었다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/davidondrej/cloudroom",
+      "published_at": "2026-12-09T14:07:38.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "OpenRouter, 2026년 AI 트렌드 보고서 발표",
+    "lede": "API 라우팅 플랫폼 OpenRouter가 한 해 동안 집계된 모델 호출 통계와 개발자 사용 트렌드를 정리한 보고서를 게시했다.",
+    "why_now": "실제 API 호출 데이터를 기반으로 오픈소스 및 상용 모델 사용 변화 추이를 확인할 수 있다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://openrouter.ai/state-of-ai/2026",
+    "published_at": "2026-12-08T17:00:16.000Z"
+  }
+}
