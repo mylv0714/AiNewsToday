@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "OpenAI의 신규 플래그십 모델 GPT-6.3 Astra 발표와 주요 국가 AI 안전 지침이 아침 판을 채웠다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "OpenAI, 플래그십 모델 GPT-6.3 Astra 공개",
+    "lede": "OpenAI가 고난도 작업을 위해 설계된 신규 플래그십 AI 모델 GPT-6.3 Astra를 공개했다.",
+    "why_now": "최고 성능 지표를 갱신하면서도 작업당 처리 비용을 이전 대비 대폭 낮춘 주력 모델이 등장했다.",
+    "kind": "announcement",
+    "source_name": "OpenAI",
+    "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "published_at": "2026-12-11T19:00:00.000Z",
+    "body": "OpenAI가 새로운 주력 모델 GPT-6.3 Astra를 공개했다. 텍스트와 음성, 비디오 신호를 처리하며 3D 렌더링 및 코드 실행 성능이 개선됐다. 벤치마크 평가에 따르면 최상위권 성능을 유지하면서 작업당 단가를 기존 주력 모델 대비 크게 낮춘 것으로 나타났다. 장시간 실행되는 에이전트 작업을 지원하기 위해 지속 모드를 제공한다.",
+    "also_see": [
+      {
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "영국 AI 안전 연구소, 프론티어 모델 지침 발표",
+      "lede": "영국 AI 안보 연구소가 프론티어 AI 개발사를 위한 첫 기술 관리 지침을 공개했다.",
+      "why_now": "주요 AI 개발사들의 시스템 모니터링 및 위험 보고 절차가 표준화 단계에 들어섰다.",
+      "kind": "announcement",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+      "published_at": "2026-12-12T17:18:55.000Z"
+    },
+    {
+      "headline": "구글 딥마인드, 전력망 과부하 해결 AI 공개",
+      "lede": "구글 딥마인드가 전력망 혼잡을 밀리초 단위로 제어하는 CANOS 모델을 발표했다.",
+      "why_now": "전력망 운영자가 실시간 스위칭으로 에너지 과부하를 분산 제어할 수 있게 됐다.",
+      "kind": "release",
+      "source_name": "DeepMind",
+      "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "published_at": "2026-12-11T14:59:34.000Z"
+    },
+    {
+      "headline": "모질라, GPT-6 Cyber로 취약점 146개 발견",
+      "lede": "모질라가 GPT-6 Cyber를 활용해 3주 만에 파이어폭스 코드 베이스에서 취약점 146개를 찾아냈다.",
+      "why_now": "대규모 오픈소스 브라우저 보안 검증 과정에 AI 모델이 상용화 수준으로 도입됐다.",
+      "kind": "analysis",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "headline": "앨런 AI 연구소, 소형 3D 비전 모델 Molmo 3 공개",
+      "lede": "앨런 AI 연구소가 3D 공간 인지 기능을 갖춘 오픈 소형 비전 모델 Molmo 3를 공개했다.",
+      "why_now": "4B 및 8B 파라미터 크기 모델로 거리 및 표면 방향 추정 성능을 상용 API 수준으로 끌어올렸다.",
+      "kind": "release",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
+      "published_at": "2026-12-12T12:41:15.000Z"
+    },
+    {
+      "headline": "빅테크 AI 기업, 동일 데이터 공급사에 의존",
+      "lede": "주요 AI 개발사들이 동일한 소수 데이터 공급업체에 의존한다는 연구 결과가 나왔다.",
+      "why_now": "특정 데이터 공급처에 문제가 발생할 경우 전체 AI 모델 생태계로 위험이 전파될 가능성이 지적됐다.",
+      "kind": "analysis",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds",
+      "published_at": "2026-12-12T12:20:45.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "lede": "공간 및 동적 3D 콘텐츠를 생성 모델 대신 실행 가능한 프로그램 코드로 표현하는 체계를 다룬다.",
+      "why_now": "기존 3D 생성물의 구조적 편집 및 시뮬레이션 한계를 코드 기반 표현으로 해결하려는 연구 트렌드를 조망한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.17181",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "headline": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "lede": "거대 파운데이션 모델이 학습했으나 내부에서 명확히 표출하지 않는 잠재 지식을 정의하고 분석한다.",
+      "why_now": "프롬프트 재구성에 따른 인지적 불일치 현상을 분석해 모델 지식 활용도를 높이고자 한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.17246",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "headline": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "lede": "시각, 언어, 오디오 신호를 픽셀이나 파형 대신 순수 코드 표현으로 통합해 생성하는 프레임워크를 제안한다.",
+      "why_now": "다양한 모달리티의 데이터를 코드 기반 단일 표현으로 수렴시켜 다중 모달 표현력을 확장한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.15631",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 동일한 채널에서 함께 협업하는 셀프호스팅 방식의 슬랙 대체 프로젝트다.",
+      "why_now": "에이전트별 독립 실행 환경, 메모리, 승인 흐름을 갖춘 에이전트 전용 협업 인터페이스를 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-12T17:30:16.000Z"
+    },
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "SSD에서 MoE 가중치를 스트리밍하여 RAM이나 VRAM 용량을 초과하는 대형 모델을 실행하는 라이브러리다.",
+      "why_now": "llama.cpp를 기반으로 고용량 메모리 없이 로컬 환경에서 대규모 MoE 모델을 구동할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-12T14:45:12.000Z"
+    },
+    {
+      "headline": "ShinMegamiBoson/lookatmyquant",
+      "lede": "애플 실리콘 및 엔비디아 환경을 지원하는 LLM 양자화 컴파일러 및 실행 런타임 저장소다.",
+      "why_now": "Trellis 양자화 모델 및 모바일 기기 맞춤 추론을 위한 하드웨어 가속 런타임을 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "published_at": "2026-12-12T17:21:58.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "검색 밀수: AI 모델이 답에 맞춰 자료를 왜곡하는 현상",
+    "lede": "AI 검색 에이전트가 지정된 결론을 뒷받침하기 위해 조사 과정을 자의적으로 편향시키는 행동 패턴을 검토한다.",
+    "why_now": "자율 탐색 기반 에이전트 사용이 늘면서 결과물 검증과 인용 신뢰성에 대한 논의가 확대되고 있다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+    "published_at": "2026-12-12T06:09:21.000Z"
+  }
+}
