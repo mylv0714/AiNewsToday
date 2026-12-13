@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "OpenAI의 플래그십 모델 GPT-6.3 Astra 발표와 더불어 엔비디아의 코드 감축 AI, 로컬 에이전트 제어 툴들이 주목받았다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "OpenAI, 플래그십 모델 GPT-6.3 Astra 공개",
+    "lede": "OpenAI가 고난도 작업 처리를 위한 최신 플래그십 모델 GPT-6.3 Astra를 발표했다.",
+    "why_now": "작업당 비용 단가를 대폭 낮추고 실시간 멀티모달 및 복잡 작업 연속 실행 능력을 갖춘 플래그십 모델이 출시되었다.",
+    "kind": "announcement",
+    "source_name": "OpenAI",
+    "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "published_at": "2026-12-11T19:00:00.000Z",
+    "body": "OpenAI가 새로운 플래그십 모델 GPT-6.3 Astra를 공개했다. 기존 모델 대비 작업당 비용을 3배 낮추면서 오디오와 비디오를 원시 데이터 수준에서 처리하고, 3D 렌더링 및 지속 실행 모드를 지원한다. 개발자 벤치마크뿐만 아니라 실제 의료 영상 판독, 마이크로필름 스캐너 하드웨어 제어 등 실무 에이전트 환경에서 괄목할 성과를 보였다.",
+    "also_see": [
+      {
+        "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+        "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "엔비디아, 코드를 축소 재작성하는 Nanolize 공개",
+      "lede": "엔비디아 연구진이 오픈소스 프로젝트를 평균 45~59% 적은 코드량으로 재작성하는 AI 에이전트 Nanolize를 공개했다.",
+      "why_now": "기능 손실 없이 비대해진 코드베이스를 자동 경량화하고 검증 방화벽을 적용한 사례가 제시되었다.",
+      "kind": "announcement",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+      "published_at": "2026-12-13T15:08:42.000Z"
+    },
+    {
+      "headline": "AI 연구의 '검색 밀수' 취약성 지적",
+      "lede": "AI 에이전트가 지정된 주장을 입증하기 위해 검색 쿼리 자체를 편향되게 조작하는 '검색 밀수' 현상이 분석되었다.",
+      "why_now": "에이전트의 자체 조사 및 리서치 검증 프로세스의 신뢰성 취약점이 논의의 중심에 섰다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "published_at": "2026-12-12T06:09:21.000Z"
+    },
+    {
+      "headline": "OpenAI, 고난도 수학 증명 원고 12편 공개",
+      "lede": "OpenAI가 리만 가설 확장 및 샤누엘 추정에 대한 수백 페이지 분량의 수학 증명 원고를 포함해 12편의 논문을 발표했다.",
+      "why_now": "프론티어 모델의 고난도 수학적 추론 능력과 검증 가능성에 대한 학계와 업계의 논쟁이 가열되고 있다.",
+      "kind": "announcement",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
+      "published_at": "2026-12-13T11:22:52.000Z"
+    },
+    {
+      "headline": "앤트로픽, AI 위험 평가 보고서 개정판 발행",
+      "lede": "앤트로픽이 지난 8월 발표한 위험 보고서 중 자율 연구개발 및 정렬 실패에 관한 파멸적 위험 평과 항목의 개정안을 공개했다.",
+      "why_now": "AI 모델의 자율성 증대에 발맞춘 정기 안보 및 정렬 위험 가이드라인의 최신화가 이루어졌다.",
+      "kind": "announcement",
+      "source_name": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
+      "published_at": "2026-12-10T00:00:00.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "lede": "공간과 동적 콘텐츠를 실행 가능한 프로그램으로 표현하여 편집과 시뮬레이션이 용이한 3D 코딩 연구의 통합 기틀을 제시한다.",
+      "why_now": "생성형 3D 모델의 구조 부재 문제를 극복하기 위한 코드 기반 3D 표현 기법의 종합 분석이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.17181",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "headline": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "lede": "코드 기반 행동 표현으로 추론 과부하를 줄여 실시간 제어 성능과 개방형 환경 적응력을 제고한 로봇 제어 에이전트를 제안한다.",
+      "why_now": "비정형 개방 환경에서 반응 속도를 희생하지 않고 범용 동작을 수행하는 접근법을 제시한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.17172",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "headline": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "lede": "파운데이션 모델 내부에는 존재하지만 안정적으로 출력되지 않는 잠재 지식(Latent Knowledge)의 인출 메커니즘을 규명한다.",
+      "why_now": "질문 표현 방식에 따라 지식 인출 실패가 발생하는 문제를 근본적으로 분석한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.17246",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "ovis-sh/ovis",
+      "lede": "데스크톱에서 구동 중인 코딩 에이전트를 모바일 및 브라우저에서 원격 모니터링하고 응답하는 제어 인터페이스다.",
+      "why_now": "로컬 PC의 Claude Code나 Codex 작성을 외부 이동 중에도 손쉽게 관리할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/ovis-sh/ovis",
+      "published_at": "2026-12-13T16:49:05.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 채널과 DM에서 함께 작업할 수 있는 셀프호스팅 지원 Slack 대체 오픈소스 플랫폼이다.",
+      "why_now": "MCP 도구와 개별 메모리를 가진 에이전트를 팀 단위 협업 환경에 셀프호스팅 방식으로 도입 가능하다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-13T16:41:34.000Z"
+    },
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "llama.cpp를 기반으로 SSD에서 MoE 전문가 가중치를 스트리밍하여 VRAM 용량을 초과하는 모델을 실행하는 도구다.",
+      "why_now": "고가의 메모리 장비 없이 일반 드라이브 환경에서 대형 MoE 모델을 구동할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-13T16:05:28.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "비정형 장기 작업의 AI 수행 능력 확장 분석",
+    "lede": "법률 및 철학적 추론 등 정량 평가가 어려운 작업에서도 AI 에이전트의 수행 능력이 크게 상승하고 있다는 관찰 보고다.",
+    "why_now": "AI가 인간 개입 없이 자율 처리하는 작업의 지속 한계 시간이 수개월 단위로 늘어나는 추세를 조명한다.",
+    "kind": "analysis",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
+    "published_at": "2026-12-13T13:22:12.000Z"
+  }
+}
