@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "대형 모델의 소폭 업데이트와 로보틱스·에이전트 오픈소스가 주를 이룬 조용한 아침.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "DeepSeek V4.1-Flash 병렬 툴 콜 업데이트",
+    "lede": "DeepSeek가 V4.1-Flash 모델에 병렬 툴 콜과 확장된 컴퓨터 제어 기능을 추가했다.",
+    "why_now": "에이전트 실행 속도 개선을 위한 실질적인 API 및 기능 업데이트가 공개되었기 때문이다.",
+    "kind": "release",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control",
+    "published_at": "2026-12-14T16:07:19.000Z",
+    "body": "DeepSeek는 V4.1-Flash-1214 업데이트를 통해 에이전트 작업 수행 속도를 높이기 위한 병렬 툴 콜 기능을 도입했다. 벤치마크 점수 소폭 상승과 함께 컴퓨터 제어 범위가 넓어졌으나, 여전히 선도 프로프라이테리 모델과의 격차는 존재한다. 실무 에이전트 파이프라인에서 지연 시간을 줄이려는 시도로 주목할 만하다.",
+    "also_see": []
+  },
+  "overnight": [
+    {
+      "headline": "MS 연구진, AI 거부 반응 우회 기술 방어 연구 발표",
+      "lede": "마이크로소프트 연구진이 Sparbliterate와 같은 AI 거부 반응 제거 기법에 맞서는 'Fool’s Gold' 방어의 유효성을 분석했다.",
+      "why_now": "모델 안전성과 우회 기법 간의 공방을 다룬 최신 연구 결과이기 때문이다.",
+      "kind": "analysis",
+      "source_name": "Microsoft Research",
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "published_at": "2026-12-14T17:01:03.000Z"
+    },
+    {
+      "headline": "오픈AI, NORAD 산타 추적 홀리데이 워크숍 공개",
+      "lede": "오픈AI가 NORAD와 협력하여 엘프 꾸미기, 장난감 디자인 등 홀리데이 액티비티를 선보였다.",
+      "why_now": "연말 시즌을 맞아 공식 블로그를 통해 공개된 이벤트이기 때문이다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_at": "2026-12-14T20:00:00.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "lede": "의료 추론과 전문적 판단 강화를 위해 설계된 560B MoE 오픈웨이트 모델이 공개됐다.",
+      "why_now": "의료 워크플로우를 타겟으로 하는 대규모 오픈웨이트 모델 연구이기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.16318",
+      "published_at": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "lede": "최소한의 완전한 인터페이스를 통해 실시간 제어 성능을 높인 범용 로봇 에이전트 프레임워크가 제안됐다.",
+      "why_now": "기존 비전 언어 모델 기반 로봇 에이전트의 느린 속도 문제를 해결하려는 시도이기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.18627",
+      "published_at": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "lede": "코딩 에이전트를 활용해 로봇 디버깅 경험을 다른 로봇에 전송 가능한 명시적 태스크 스킬로 변환하는 방법을 다룬다.",
+      "why_now": "로봇 경험 재사용을 위한 새로운 학습 기반 접근을 제시하기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.17072",
+      "published_at": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "inferssd",
+      "lede": "SSD에서 MoE 전문가 모델을 스트리밍하여 RAM/VRAM 용량을 초과하는 대형 모델을 구동하는 llama.cpp 기반 도구.",
+      "why_now": "로컬 하드웨어 한계를 우회하는 효율적인 모델 구동 방식을 제공하기 때문이다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-14T17:45:32.000Z"
+    },
+    {
+      "headline": "agentes-chat",
+      "lede": "팀원과 AI 에이전트가 채널과 DM에서 협업할 수 있는 오픈소스 자체 호스팅 Slack 대안.",
+      "why_now": "다양한 모델과 MCP 툴을 지원하는 협업 에이전트 플랫폼이기 때문이다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-14T18:09:04.000Z"
+    },
+    {
+      "headline": "rust-blender-mcp",
+      "lede": "Rust로 구현된 Blender MCP로, 툴 호출 속도를 20배 향상시킨 저장소.",
+      "why_now": "에이전트 툴 호출 성능 최적화를 다루는 러스트 기반 도구이기 때문이다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "published_at": "2026-12-14T14:24:39.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "AI 클론 경제와 의료계의 새로운 트렌드",
+    "lede": "제약사와 연구소들이 의사들의 AI 클론을 인터뷰에 활용하며 새로운 시장을 형성하고 있다.",
+    "why_now": "AI가 전문 인력의 의사결정 방식을 모사하는 경제적 파급 효과를 다룬 심층 보도이기 때문이다.",
+    "kind": "analysis",
+    "source_name": "MIT Tech Review",
+    "canonical_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+    "published_at": "2026-12-14T10:00:00.000Z"
+  }
+}
