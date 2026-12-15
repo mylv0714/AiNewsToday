@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "OpenAI가 Mac을 실시간으로 조작하는 Skydive를 공개했고, 기업 환경의 AI 도입 격차가 벌어지고 있다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "OpenAI, Mac 화면을 보고 조작하는 Skydive 공개",
+    "lede": "OpenAI가 ChatGPT가 사용자의 Mac 화면을 실시간으로 보고 음성이나 텍스트 지시로 직접 조작할 수 있는 Skydive를 발표했다.",
+    "why_now": "실시간 컴퓨터 제어 에이전트의 속도와 활용성이 실제 데스크톱 환경으로 확장되는 전기를 보여준다.",
+    "kind": "announcement",
+    "source_name": "OpenAI",
+    "canonical_url": "https://openai.com/index/meet-skydive",
+    "published_at": "2026-12-14T18:00:00.000Z",
+    "body": "Skydive는 사용자와 모델이 동시에 Mac 화면을 보며 협업할 수 있는 환경을 제공한다. 기존의 간접적인 API 호출 방식을 넘어 OS 레벨의 실시간 상호작용을 목표로 한다. 음성과 타이핑을 통한 직관적인 조작이 가능해 작업 생산성을 크게 끌어올릴 것으로 기대된다. 다만 권한 관리와 보안 측면에서 운영 체제 제어에 따른 리스크 검토가 필수적이다.",
+    "also_see": [
+      {
+        "title": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "OpenAI: 2026년 기업 AI 사용량 두 배 증가",
+      "lede": "OpenAI가 발표한 보고서에 따르면 2026년 기업 내 AI 사용량이 두 배 이상 늘었으며 산업 전반으로 에이전트가 확산되고 있다.",
+      "why_now": "선도 기업과 일반 기업 간의 AI 활용 격차가 본격적으로 벌어지는 현상을 진단하기 때문이다.",
+      "kind": "analysis",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_at": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "headline": "Claude Enterprise, 자동 모델 라우터 도입",
+      "lede": "Anthropic의 Claude Enterprise에 Haiku, Sonnet, Opus 간 최적의 모델을 자동 선택하는 라우터 기능이 추가됐다.",
+      "why_now": "비용과 성능 최적화를 위해 복잡한 라우팅 설정을 자동화하는 기업용 기능이 표준화되고 있다.",
+      "kind": "release",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus",
+      "published_at": "2026-12-15T13:13:57.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "lede": "물리학 최전선의 미해결 문제 41개를 포함하여 50개의 연구 태스크로 자율 AI 에이전트의 과학적 진보를 측정하는 벤치마크를 제안한다.",
+      "why_now": "최적의 정답을 모르는 상황에서 자율 연구 에이전트의 성능을 객관적으로 평가할 기준이 필요하기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.18501",
+      "published_at": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "headline": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "lede": "야외 환경에서 임의의 3D 객체를 정확히 그라운딩하기 위한 공간 지능형 다중모달 대형 언어모델 접근법을 다룬다.",
+      "why_now": "기존 2D 중심 MLLM의 한계를 넘어 물리 세계와 상호작용하는 공간 지능 시스템의 필수 요소를 다지기 때문이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.19038",
+      "published_at": "2026-12-15T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "Claude, ChatGPT, Gemini, Grok 등 다양한 모델과 MCP 툴을 지원하는 오픈소스 자체 호스팅 슬랙 대안이다.",
+      "why_now": "팀 채널에서 AI 에이전트와 인간이 브라우저 및 컴퓨터 제어 기능을 공유하며 협업할 수 있는 환경을 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-15T15:20:26.000Z"
+    },
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "llama.cpp를 기반으로 SSD에서 MoE 전문가 모델을 스트리밍하여 RAM이나 VRAM 용량보다 큰 모델을 실행하는 도구다.",
+      "why_now": "하드웨어 메모리 한계를 우회하여 대형 모델을 로컬에서 구동하려는 수요를 직접 겨냥한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-15T14:20:42.000Z"
+    },
+    {
+      "headline": "walidboulanouar/freefall",
+      "lede": "모든 모델과 연동하여 음성과 화면 조작을 지원하는 오픈소스 macOS 에이전트 구현체다.",
+      "why_now": "데스크톱 컴퓨터 제어 기능의 오픈소스 대안을 빠르게 구현해 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/walidboulanouar/freefall",
+      "published_at": "2026-12-15T13:58:24.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "구글 연구 데이터로 본 과학계의 AI 활용 현황",
+    "lede": "구글, DeepMind, MIT FutureTech의 공동 연구를 통해 과학자들이 AI를 활용해 시간을 절약하고 새로운 연구 질문에 답하는 방식을 분석했다.",
+    "why_now": "연구 현장에서 AI가 단순 보조 도구를 넘어 실제 가설 검증과 연구 프로세스에 깊이 침투하고 있는 실태를 보여준다.",
+    "kind": "analysis",
+    "source_name": "Google AI",
+    "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+    "published_at": "2026-12-15T15:00:00.000Z"
+  }
+}
