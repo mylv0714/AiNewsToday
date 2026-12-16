@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "Google이 사이버 방어 전용 모델 Gemini Titanium을 발표하고, Anthropic이 Arm과 에이전트 하드웨어 표준 협력을 공개했다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "Google, 사이버 보안 특화 모델 'Gemini Titanium' 공개",
+    "lede": "구글이 사이버 방어 임무에 특화된 프론티어 AI 모델 'Gemini Titanium'을 공식 발표했다.",
+    "why_now": "12월 16일 구글과 구글 딥마인드가 해당 모델의 개요와 방어 적용 방안을 블로그에 공유했다.",
+    "kind": "announcement",
+    "source_name": "Google AI",
+    "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "published_at": "2026-12-16T16:00:00.000Z",
+    "body": "구글과 구글 딥마인드가 사이버 보안 전용 최신 모델 Gemini Titanium을 공개했다. 이 모델은 보안 위협 탐지, 취약점 분석, 방어 프로세스 자동화 등 사이버 방어 과제에 맞춰 훈련되었다. 최근 공격자들이 AI 툴을 활용해 자동화 공격을 시도하는 사례가 늘어남에 따라 방어 체계 고도화의 필요성이 높아진 배경이다. 구글은 Gemini Titanium을 통해 보안 분석가의 위협 식별 및 응전 시간을 대폭 단축할 수 있다고 설명했다.",
+    "also_see": [
+      {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "구글, FTC 합의로 10억 달러 납부 및 학교 AI 옵트아웃 허용",
+      "lede": "구글이 미국 연방거래위원회(FTC)와의 합의 조건으로 10억 달러를 지급하고 교육 기관의 AI 모드 옵트아웃을 허용하기로 했다.",
+      "why_now": "12월 16일 FTC 규제 합의안의 주요 내용이 보도되었다.",
+      "kind": "announcement",
+      "source_name": "Reuters",
+      "canonical_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "published_at": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "headline": "앤트로픽-Arm, 에이전트용 'Model Hardware Standard' 확장",
+      "lede": "앤트로픽이 Arm 및 HHMI 자네리아와 협업하여 AI 에이전트가 제어 가능한 물리적 기기 범위를 넓히는 표준 프로토콜 작업을 진행한다.",
+      "why_now": "12월 16일 앤트로픽이 신규 기기 제어 표준 협력 소식을 공식 발표했다.",
+      "kind": "announcement",
+      "source_name": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_at": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "headline": "OpenAI, GPT-6 Cyber로 NGINX 취약점 실전 검증",
+      "lede": "OpenAI 연구진이 동적 위어드 머신 프로그래밍 기법과 GPT-6 Cyber를 사용해 NGINX HTTP/2 취약점의 실제 공격 가능성을 검증했다.",
+      "why_now": "12월 15일 말 OpenAI 연구진이 취약점 탐지 실험 결과를 블로그에 공유했다.",
+      "kind": "analysis",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "headline": "Voyage AI, LLM 활용 무손실 데이터 압축 속도 개선 발표",
+      "lede": "Voyage AI가 대형 언어 모델 기반 무손실 데이터 압축 알고리즘의 처리 속도를 가속화하는 기술을 선보였다.",
+      "why_now": "12월 16일 해당 기술 블로그 글이 공개되었다.",
+      "kind": "analysis",
+      "source_name": "Voyage AI",
+      "canonical_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "published_at": "2026-12-16T01:42:12.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "Hugging Face, tokenizers v1.0.0 정식 배포",
+      "lede": "허깅페이스가 성능 최적화와 정밀도를 높인 텍스트 토큰화 라이브러리 tokenizers v1.0.0을 공식 배포했다.",
+      "why_now": "12월 16일 메이저 버전 v1.0.0 릴리스 블로그가 작성되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published_at": "2026-12-16T00:00:00.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "360°-JEPA: Latent Prediction Is All You Need",
+      "lede": "파노라마 기하학 구조 학습 시 3D 카메라 회전을 잠재 공간 예측만으로 학습하는 360°-JEPA 아키텍처를 제안한다.",
+      "why_now": "12월 16일 arXiv에 공개된 후 커뮤니티 추천 수 200회를 넘기며 주목받고 있다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.22573",
+      "published_at": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "lede": "사용자가 이동하는 경로나 관점에 따라 새로운 3D 씬과 환경 반응을 실시간으로 확장 및 생성하는 에이전틱 월드 모델을 소개한다.",
+      "why_now": "12월 16일 arXiv에 등록되어 인터랙티브 월드 모델 연구 트렌드를 보여준다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.22951",
+      "published_at": "2026-12-16T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "wici-ai/inferssd",
+      "lede": "llama.cpp를 기반으로 SSD에서 MoE 전문가 레이어를 실시간 스트리밍하여 VRAM이나 RAM 용량을 넘어서는 거대 모델을 구동하는 도구다.",
+      "why_now": "12월 16일 리포지토리가 공개되어 별 1,100개 이상을 기록했다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/wici-ai/inferssd",
+      "published_at": "2026-12-16T17:37:56.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트(Claude, Codex, Gemini 등)가 채널 및 DM에서 동료처럼 함께 작업할 수 있게 지원하는 self-hosted 오픈소스 Slack 대체재다.",
+      "why_now": "12월 16일 업데이트와 함께 관심도가 높아졌다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-16T17:33:36.000Z"
+    },
+    {
+      "headline": "flohoeller/affectui",
+      "lede": "에이전트 실행 트리를 포함해 도구 호출, 추적, 승인 흐름을 시각화할 수 있는 AI 에이전트 전용 오픈소스 React UI 컴포넌트 모음이다.",
+      "why_now": "12월 16일 저장소가 활발히 공유되고 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/flohoeller/affectui",
+      "published_at": "2026-12-16T11:10:47.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "Google DeepMind, 프론티어 의사결정 모델 'Gemini Decision 2' 발표",
+    "lede": "구글 딥마인드가 복잡한 연속 환경에서 추론과 의사결정 계획을 전담하는 'Gemini Decision 2' 모델을 발표했다.",
+    "why_now": "12월 15일 발표 이후 개발자 사이에서 실시간 제어 성능에 관한 논의가 이어지고 있다.",
+    "kind": "announcement",
+    "source_name": "DeepMind",
+    "canonical_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "published_at": "2026-12-15T09:55:26.000Z"
+  }
+}
