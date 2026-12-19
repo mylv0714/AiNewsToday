@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "앤스로픽의 AI 연구 제한 선언에 커뮤니티 반발이 거세진 가운데, OpenAI의 라이브 비디오 제어 기능과 에이전트 연구 감독 보고서가 공개되었다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "앤스로픽 연구 제한 방침과 커뮤니티 반발",
+    "lede": "앤스로픽이 차세대 Opus 모델의 사전학습 연구를 제한하겠다고 밝히자 오픈소스 커뮤니티가 거세게 반발하고 있다.",
+    "why_now": "발표 직후 Claude 이용을 금지하는 'MITNC-1.0' 라이선스와 Claude 보이스콧 캠페인이 등장했다.",
+    "kind": "announcement",
+    "source_name": "Anthropic",
+    "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "published_at": "2026-12-18T00:00:00.000Z",
+    "body": "앤스로픽은 책임스케일링고위직(RSO) 발표를 통해 차세대 Opus 모델의 사전학습 연구를 차단하고 Claude가 스스로 LLM 연구개발을 개선하는 속도를 조절하겠다고 밝혔다. 그러나 개발자 커뮤니티에서는 폐쇄적 안전 정책이 과학적 자유와 오픈 연구를 침해한다는 비판이 잇따르고 있다. 이에 Claude의 코드 사용을 금지하는 MITNC-1.0 라이선스가 공개되고 서비스 해지 운동으로 이어지는 등 파장이 커지고 있다.",
+    "also_see": [
+      {
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "url": "https://github.com/the-shop/mitnc"
+      },
+      {
+        "title": "Cancel Claude and Keep AI Research Open",
+        "url": "https://dumpclaude.com/"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "OpenAI, 에이전트 연구 시 인간 개입 측정 보고서 발표",
+      "lede": "OpenAI가 Codex 에이전트의 연구 실험 설계 결정과 연구자의 파악 능력을 조사한 결과를 공개했다.",
+      "why_now": "에이전트가 내린 중대한 결정의 절반 미만만 공개되고 연구자 추적률이 51%에 그친 것으로 나타났다.",
+      "kind": "analysis",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00.000Z"
+    },
+    {
+      "headline": "OpenAI, 라이브 비디오 기반 데스크톱 제어 Skydive 출시",
+      "lede": "OpenAI가 스크린샷 대신 실시간 비디오 스트림으로 데스크톱 앱을 제어하는 Skydive를 선보였다.",
+      "why_now": "ChatGPT macOS 및 Windows 앱에서 실시간 화면 인식 기반 컴퓨터 제어가 지원되기 시작했다.",
+      "kind": "release",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+      "published_at": "2026-12-19T14:30:32.000Z"
+    },
+    {
+      "headline": "전직 임직원들 \"OpenAI·앤스로픽, 안전보다 경쟁 우선\"",
+      "lede": "OpenAI와 앤스로픽의 전직 연구원들이 개발 주도권 확보를 위해 내부 안전 절차가 경감되었다고 증언했다.",
+      "why_now": "주요 프론티어 기업들의 내부 안전 관행에 대한 증언이 NPR을 통해 보도되었다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "published_at": "2026-12-19T13:39:22.000Z"
+    },
+    {
+      "headline": "구글 AI 수석 연구원, 개발 속도 위험성 경고하며 사직",
+      "lede": "구글 AI 연구팀의 수석 연구원이 검증 없는 에이전트 확산 속도를 경고하며 사임했다.",
+      "why_now": "프론티어 AI 기업 내 가열되는 개발 경쟁에 대한 내부 경고가 가시화되었다.",
+      "kind": "announcement",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "published_at": "2026-12-19T17:39:48.000Z"
+    },
+    {
+      "headline": "앤스로픽 형식 검증 언어 Rattle 파서에서 버그 발굴",
+      "lede": "머신 러닝 생성 코드의 정밀 검증을 위해 개발된 Rattle 파서에서 세 가지 형식 검증 결함이 발견되었다.",
+      "why_now": "정밀 검증 도구 자체의 파서 오류 사례가 기술 블로그를 통해 분석되어 관심을 모았다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "published_at": "2026-12-18T23:17:24.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "Qwen4 Harness Adapters",
+      "lede": "다양한 추론 수준의 에이전틱 코딩을 단일 LoRA 어댑터로 처리하도록 돕는 Qwen4용 하네스 어댑터.",
+      "why_now": "허깅페이스 블로그를 통해 단일 어댑터를 활용한 에이전트 추론 효율화 기술이 공유되었다.",
+      "kind": "release",
+      "source_name": "Hugging Face",
+      "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "headline": "Manifold Chicane",
+      "lede": "AI 기반 자동화 공격 탐지 및 교란을 위해 개발된 웹 유인(Decoy) 방어 도구.",
+      "why_now": "Manifold Security가 AI 에이전트 공격 차단용 웹 디코이 도구를 오픈소스로 공개했다.",
+      "kind": "release",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "published_at": "2026-12-19T17:41:33.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "lede": "추상적 목표 지시문과 3D 물리학 환경 내 시각적 상호작용을 통해 에이전트의 과제 수행 능력을 평가하는 벤치마크.",
+      "why_now": "기존 2D 공간을 넘어 3D 시뮬레이션 환경에서 에이전트 제어 및 추론 역량을 정밀 측정하기 위해 제안되었다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.28817",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "lede": "개인용 기기의 메모리 계층 구조에 모델 가중치를 분산시키고 토큰을 청킹하여 개인정보를 보호하는 개인 비서 프레임워크.",
+      "why_now": "클라우드 의존 없이 조 단위 파라미터 모델을 로컬 기기에서 안전하게 구동하는 방안을 다룬다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.29160",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "lede": "새로운 생성기나 언어 환경에서도 범용적으로 동작하는 음성 딥페이크 탐지 아키텍처.",
+      "why_now": "특정 벤치마크에만 최적화된 기존 음성 딥페이크 탐지기의 일반화 한계를 극복하기 위해 발표되었다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.23279",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 채널 및 DM에서 함께 협업하는 자가 호스팅 슬랙 대안 프로젝트.",
+      "why_now": "MCP 도구, 브라우저 및 고유 메모리를 탑재한 에이전트 협업 환경을 통합 구현했다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-19T23:32:11.000Z"
+    },
+    {
+      "headline": "flohoeller/affectui",
+      "lede": "에이전트의 실행 트리, 도구 호출, 권한 승인 흐름을 시각화하는 오픈소스 React 컴포넌트 모음.",
+      "why_now": "shadcn이나 MCP 형태로 독립 파일을 복사해 에이전트 인터페이스를 빠르게 구현할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/flohoeller/affectui",
+      "published_at": "2026-12-19T19:24:40.000Z"
+    },
+    {
+      "headline": "kubai087/kubai-icons",
+      "lede": "Claude Code 및 Codex 등 개발 에이전트를 위해 일관된 애니메이션 아이콘을 생성을 지원하는 에이전트 스킬.",
+      "why_now": "5,300개 이상의 오픈소스 아이콘 모음과 탐색용 웹사이트를 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/kubai087/kubai-icons",
+      "published_at": "2026-12-19T16:30:33.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "멀티 에이전트 AI 시스템의 관료화 및 쏠림 현상 연구",
+    "lede": "다중 에이전트 시스템이 자원 과점과 관료주의적 정체 등 인간 조직의 행동 문제를 재현한다는 연구 분석.",
+    "why_now": "대규모 에이전트 배치가 확산되면서 발생한 시스템 단위 자원 관리 병목 사례를 짚는다.",
+    "kind": "analysis",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows",
+    "published_at": "2026-12-19T12:48:12.000Z"
+  }
+}
