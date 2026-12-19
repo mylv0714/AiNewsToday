@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "구글이 경량·고속 에이전트 모델 Gemini Helium을 공개했고, OpenAI는 실시간 양방향 비디오 모델 GPT-Live-1.2를 출시했다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "구글, 속도와 단가를 개선한 Gemini Helium 출시",
+    "lede": "구글이 에이전트 연산과 일상 업무에 맞춰 추론 속도를 높이고 단가를 낮춘 신규 AI 모델 Gemini Helium을 공개했다.",
+    "why_now": "Claude Opus 5.5급 성능을 기존 대비 3분의 1 비용으로 제공하는 공식 명세와 API 문서가 오늘 공개되었다.",
+    "kind": "announcement",
+    "source_name": "Google AI",
+    "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "published_at": "2026-12-18T16:33:12.000Z",
+    "body": "구글이 발표한 Gemini Helium은 병렬 처리와 자율 에이전트 워크플로우에 최적화된 모델이다. 최고 추론 설정 기준으로 Artificial Analysis 인텔리전스 지수에서 Claude Opus 5.5 수준의 성능 지표를 달성하면서도 단가는 약 3분의 1 수준으로 인하했다. 일상적인 코드 생성과 반복 작업의 지연 시간을 줄이는 데 중점을 뒀다. 구글 클라우드 플랫폼 명세와 전용 릴리스 블로그를 통해 세부 API 규격이 동시 제공된다.",
+    "also_see": [
+      {
+        "title": "Gemini Helium Docs",
+        "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+      }
+    ]
+  },
+  "overnight": [
+    {
+      "headline": "OpenAI, 양방향 실시간 비디오 GPT-Live-1.2 공개",
+      "lede": "OpenAI가 화면을 실시간으로 확인하며 음성 대화를 나누는 GPT-Live-1.2를 ChatGPT와 API에 출시했다.",
+      "why_now": "음성과 시각 입력이 동시에 완벽히 전두행(Full-duplex) 처리되는 신규 멀티모달 모델 서비스가 오늘 시작되었다.",
+      "kind": "release",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "headline": "OpenAI, ChatGPT 전용 Intelligent UI 아키텍처 발표",
+      "lede": "OpenAI가 동적 UI를 렌더링하기 위한 서버 측 컴파일러와 클라이언트 런타임 구조를 정리해 공개했다.",
+      "why_now": "에이전트 인터랙션을 프론트엔드에 실시간 렌더링하는 ChatGPT 내부 아키텍처 명세가 처음 개방되었다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "headline": "OpenAI, Etched 칩 기반 커널 최적화 실측 결과 공개",
+      "lede": "OpenAI 모델을 Etched 가속 칩에 이식해 28시간 만에 추론 성능 한계의 97%까지 최적화했다.",
+      "why_now": "맞춤형 AI 반도체 위에서 고속 추론 커널을 구축한 수치화된 실증 사례가 발표되었다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/faster-inference-with-etched",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "headline": "구글 딥마인드 AI 해석가능성 팀장 닐 난다 사임",
+      "lede": "구글 딥마인드에서 3년간 AI 해석가능성(Interpretability) 연구팀을 이끌어온 닐 난다가 사퇴를 밝혔다.",
+      "why_now": "프론티어 모델의 내부 메커니즘을 규명하던 핵심 연구 리더의 사임 소식이 전달되었다.",
+      "kind": "announcement",
+      "source_name": "Hacker News",
+      "canonical_url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "published_at": "2026-12-18T20:30:37.000Z"
+    },
+    {
+      "headline": "앤스로픽, Arm과 에이전트용 하드웨어 표준 협력",
+      "lede": "앤스로픽이 Arm 및 HHMI Janelia와 제휴해 AI 에이전트가 제어할 물리 기기용 표준을 확대한다.",
+      "why_now": "Model Hardware Standard를 개원하여 에이전트의 물리 장비 조작 범위를 늘리기 위한 작업이다.",
+      "kind": "announcement",
+      "source_name": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_at": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "headline": "OpenAI, AI 연구 에이전트의 인간 감시 측정 보고서 발간",
+      "lede": "Codex가 실험을 설계할 때 인간 연구자가 통제력을 얼마나 유지하는지 측정한 연구 결과가 공개되었다.",
+      "why_now": "자율 연구 에이전트 도입에 따른 감독 실태 파악 수치가 리포트로 정리되었다.",
+      "kind": "announcement",
+      "source_name": "OpenAI",
+      "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00.000Z"
+    }
+  ],
+  "tools": [],
+  "papers": [
+    {
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "lede": "신규 생성기와 다국어 환경에서도 탐지 성능이 저하되지 않도록 일반화 능력을 강화한 딥페이크 음성 탐지 아키텍처다.",
+      "why_now": "기존 벤치마크에서는 높은 정밀도를 보이다가 실제 입출력 채널이 바뀌면 무너지는 탐지 모델 한계를 극복하고자 작성되었다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.23279",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "lede": "입력 토큰을 청크화하고 메모리 계층 구조에 가중치를 분산시켜 소비자용 기기에서 조 단위 파라미터 모델을 로컬 구동한다.",
+      "why_now": "클라우드 의존 없이 로컬 장비에서 프론티어 개인 비서를 개인정보 유출 걱정 없이 운용하기 위한 기법을 제안한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.29160",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "lede": "시뮬레이션 3D 물리 환경에서 추상적인 지시문으로 시각 상호작용 과제를 수행하는 능력을 측정하는 벤치마크다.",
+      "why_now": "평면 2D 인지를 넘어 물리적 공간 내 로봇 제어와 추상 목표 해석을 동시에 평가하기 위함이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.28817",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "채널과 DM에서 인간 팀원과 MCP 기반 에이전트가 함께 협업하도록 만든 자가호스팅 오픈소스 Slack 대체 플랫폼이다.",
+      "why_now": "에이전트에 브라우저 및 컴퓨터 접근 권한을 부여해 독립된 팀원으로 참여시키는 커뮤니케이션 툴이다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-19T00:22:31.000Z"
+    },
+    {
+      "headline": "ShinMegamiBoson/lookatmyquant",
+      "lede": "Apple Silicon 및 CUDA 환경에서 격자 양자화 LLM 및 투기적 복호화를 지원하는 고속 런타임 컴파일러다.",
+      "why_now": "로컬 장비에서 모바일 경량 모델과 대형 모델 추론 속도를 높이기 위한 양자화 런타임 구현체다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "published_at": "2026-12-18T20:03:15.000Z"
+    },
+    {
+      "headline": "flohoeller/affectui",
+      "lede": "에이전트 실행 트리, 도구 호출 기록, 작업 이전 및 승인 단계를 시각화하는 React UI 컴포넌트 모음집이다.",
+      "why_now": "shadcn이나 MCP 인터페이스로 에이전트 전용 대시보드를 빠르게 구축할 수 있는 오픈소스 컴포넌트를 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/flohoeller/affectui",
+      "published_at": "2026-12-18T14:13:54.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "AI 벤치마크 수치에 숨겨진 착시와 실체",
+    "lede": "공개 벤치마크 리더보드 점수가 실제 프로덕션 환경의 성능으로 이어지지 않는 구조적 이유를 분석했다.",
+    "why_now": "수치 마케팅이 범람하는 가운데 현업에서 모델 평가 기준을 어떻게 재정립할지 가이드를 제시한다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://hamel.dev/blog/posts/benchmarks",
+    "published_at": "2026-12-18T08:44:07.000Z"
+  }
+}
