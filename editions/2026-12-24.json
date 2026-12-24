@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "OpenAI의 애니메이션 제어 기술 프리뷰와 함께 Claude 5.6의 API 커뮤니티 논쟁 및 에이전트 인프라 오픈소스 도구가 이어졌다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "OpenAI, 애니메이션 편집 기술 Animating worlds 공개",
+    "lede": "OpenAI가 아티스트가 AI를 활용해 편집 가능한 애니메이션을 생성하고 제어할 수 있는 신규 기술 프리뷰를 선보였다.",
+    "why_now": "단순 비디오 생성을 넘어 프레임 레이어와 요소를 제어하며 수정할 수 있는 작업 방식을 공식 발표했다.",
+    "kind": "announcement",
+    "source_name": "OpenAI",
+    "canonical_url": "https://openai.com/index/animating-worlds",
+    "published_at": "2026-12-23T00:00:00.000Z",
+    "body": "OpenAI는 아티스트가 애니메이션 프레임과 내부 요소를 직접 다룰 수 있도록 돕는 프리뷰를 공개했다. 기존 텍스트 기반 비디오 생성 모델이 단일 결과물만 출력하던 제약에서 벗어나 프레임 단위 편집 가능성에 초점을 맞췄다. 제작자가 원하는 수준으로 세부 표현을 조정할 수 있는 제어 구조가 핵심이다. 구체적인 모델 파라미터나 API 출시 일정은 이번 미리보기 발표에서 공개되지 않았다.",
+    "also_see": []
+  },
+  "overnight": [
+    {
+      "headline": "Claude 5.6, 보장된 JSON 출력 지원 중단 논란",
+      "lede": "Anthropic이 Claude 5.6에서 보장된 JSON 출력 기능을 제거하고 생성 실패 시에도 토큰 비용을 청구하여 논란이 일었다.",
+      "why_now": "최근 출시된 Claude 5.6 API의 포맷 보장 제거 동작 방식이 개발자 커뮤니티에서 지적되었다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "published_at": "2026-12-23T13:19:20.000Z"
+    },
+    {
+      "headline": "Anthropic, 에이전트 군집 기반 자체 코드 개발 현황 공개",
+      "lede": "Anthropic의 확장 가능한 감시 팀이 엔지니어 대신 대규모 AI 에이전트 네트워크를 통해 내부 코드를 구축해온 사실이 밝혀졌다.",
+      "why_now": "외부 감사 보고서 및 내부 조직의 에이전트 가동 방식 언급이 공개되며 관심이 집중되었다.",
+      "kind": "analysis",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "published_at": "2026-12-23T20:23:10.000Z"
+    },
+    {
+      "headline": "마이크로소프트, 실행 하네스를 자율 수정하는 Boxbox 발표",
+      "lede": "마이크로소프트 연구진이 실행 도중 스스로의 런타임 하네스를 수정하는 코딩 에이전트 Boxbox 실험 결과를 공개했다.",
+      "why_now": "에이전트가 주체적으로 소프트웨어 인프라를 수정해 비용과 속도를 최적화하는 연구가 발표되었다.",
+      "kind": "analysis",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
+      "published_at": "2026-12-23T15:06:09.000Z"
+    },
+    {
+      "headline": "Anthropic 학습 데이터의 자사 비판 문서 제외 논란",
+      "lede": "Anthropic이 Claude의 사전학습 데이터셋에서 자사에 대해 비판적인 문서나 언급을 제외했다는 문서가 확인되었다.",
+      "why_now": "해당 데이터 필터링 내역이 포함된 공개 문서 PDF가 기술 커뮤니티에서 퍼지며 논쟁이 시작되었다.",
+      "kind": "analysis",
+      "source_name": "Hacker News",
+      "canonical_url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "published_at": "2026-12-23T14:17:17.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "Google, AI 에이전트에 음악 이론을 부여하는 GemJam 공개",
+      "lede": "Google Creative Lab이 AI 에이전트에 음악 이론, 악보 조작, MIDI 제어 기능을 추가하는 오픈소스 패키지 GemJam을 공개했다.",
+      "why_now": "브라우저 환경에서 에이전트가 오디오 및 음악을 제어할 수 있는 도구 8종이 배포되었다.",
+      "kind": "release",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
+      "published_at": "2026-12-23T15:45:06.000Z"
+    },
+    {
+      "headline": "Baseten, 의사결정 모델을 위한 추론 엔지니어링 발표",
+      "lede": "Baseten이 자율형 의사결정 에이전트의 지연 시간 절감과 추론 서빙 최적화를 위한 엔지니어링 가이드를 발표했다.",
+      "why_now": "복잡한 에이전트 루프에서 추론 파이프라인 최적화가 필수적인 과제로 떠올랐다.",
+      "kind": "release",
+      "source_name": "Hacker News",
+      "canonical_url": "https://www.baseten.co/blog/inference-engineering-for-decision-models",
+      "published_at": "2026-12-23T17:15:15.000Z"
+    },
+    {
+      "headline": "Datasette Edit, 웹 브라우저 기반 SQLite 수정 지원",
+      "lede": "Simon Willison이 Datasette 인터페이스 내에서 직접 SQLite 데이터를 수정할 수 있게 돕는 플러그인을 발표했다.",
+      "why_now": "Datasette 어드벤트 프로젝트 23일차 항목으로 릴리스되었다.",
+      "kind": "release",
+      "source_name": "Simon Willison",
+      "canonical_url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "published_at": "2026-12-23T23:55:15.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "lede": "기존 턴 기반 에이전트의 지연 요소를 없애고 양방향 멀티모달 아키텍처를 적용해 실시간 데스크톱 조작을 구현할 수 있음을 보여준다.",
+      "why_now": "음성 대화 위주였던 양방향 모델을 실시간 컴퓨터 제어 영역으로 확장할 필요성이 제기되었다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.35593",
+      "published_at": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "headline": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "lede": "민감한 데스크톱 작업을 위해 온디바이스 모델과 클라우드 거대 모델을 분리 및 협업시키는 하이브리드 인퍼런스 구조를 제시한다.",
+      "why_now": "클라우드 전담 에이전트의 데이터 프라이버시 문제와 높은 추론 비용을 개선하기 위함이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.36899",
+      "published_at": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "headline": "Looping Can Improve LLM Self-Assessment",
+      "lede": "추가 텍스트 토큰을 생성하는 대신 모델 내부의 계산을 루프 구조로 반복함으로써 자기 평가 정확도를 향상시킬 수 있다고 주장한다.",
+      "why_now": "생성 텍스트에 의한 간섭 없이 언어 모델의 과잉 확신 문제를 해결하기 위함이다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.36998",
+      "published_at": "2026-12-23T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "Apple Silicon에서 95B MoE 모델을 23GiB RAM으로 서빙하는 엔진",
+      "lede": "Rust와 Metal 4.1을 사용해 Apple Silicon 칩상에서 95B 규모 MoE 모델의 서빙을 가능케 하는 인퍼런스 프로젝트다.",
+      "why_now": "독립적인 Rust/Metal 구현을 통해 M 시리즈 칩의 메모리 효율성을 크게 향상시켰다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/erfanzar/inferrax",
+      "published_at": "2026-12-23T19:35:01.000Z"
+    },
+    {
+      "headline": "AI 에이전트와 팀원이 채널에서 협업하는 오픈소스 슬랙 대체재",
+      "lede": "Claude, ChatGPT, Gemini 등의 에이전트가 MCP 도구 및 컴퓨터 조작 권한을 갖고 함께 대화할 수 있는 자가 호스팅 메시징 플랫폼이다.",
+      "why_now": "에이전트가 조직 내 독자적 워크플로와 메모리를 갖고 소통하는 오픈소스 환경을 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-24T01:22:22.000Z"
+    },
+    {
+      "headline": "에이전트 작업별 토큰 예산에 맞춘 컨텍스트 컴파일러",
+      "lede": "버전 관리된 파일, 검색 지식, 메모리를 하나의 인용 가능한 컨텍스트 팩으로 묶어 에이전트에 공급하는 컨텍스트 레이어다.",
+      "why_now": "Claude Code, Cursor 등의 클라이언트에 통일된 모듈형 컨텍스트 공급 시스템을 제공한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/mirabase/mirabase",
+      "published_at": "2026-12-24T01:13:58.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "AI 에이전트 격리를 위한 Firecracker 대 GVisor 비교",
+    "lede": "e2b가 자율형 AI 에이전트의 코드 실행 환경 보안을 구성할 때 가상화 엔진인 Firecracker와 GVisor의 트레이드오프를 정리했다.",
+    "why_now": "에이전트의 샌드박스 안전성이 본격적인 생산 환경 도입의 필수 과제로 부상했다.",
+    "kind": "analysis",
+    "source_name": "Hacker News",
+    "canonical_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "published_at": "2026-12-23T19:56:25.000Z"
+  }
+}
