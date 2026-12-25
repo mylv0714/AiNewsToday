@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 9,
+  "one_liner": "엔비디아의 프론티어 AI 모델 직접 진출 선언과 Codex의 음악 합성 제한 소식이 중심을 이뤘다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "엔비디아, 프론티어 AI 모델 자체 개발 선언",
+    "lede": "젠슨 황 CEO가 엔비디아를 하드웨어 제조사를 넘어 프론티어 AI 모델 개발사로 전환하겠다고 밝혔다.",
+    "why_now": "반도체 시장을 독점한 엔비디아가 모델 레이어까지 진출하며 주요 고객사들과의 직접 경쟁에 나선다.",
+    "kind": "announcement",
+    "source_name": "VectorWire",
+    "canonical_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "published_at": "2026-12-24T11:33:09.000Z",
+    "body": "젠슨 황 엔비디아 CEO는 자사가 최첨단 기초 AI 모델 개발에 직접 참여할 것임을 공개했다. 기존 반도체 공급자 역할에서 벗어나 기초 모델 레이어의 경쟁력까지 가져가겠다는 전략이다. 이에 따라 오픈AI, 앤트로픽 등 독자 모델을 개발해 온 엔비디아의 핵심 고객사들과 수평적 경쟁 구도가 형성된다. 대규모 자체 연산 자원을 가진 엔비디아의 진입이 기존 프론티어 모델 생태계 지형에 변화를 일으킬 것으로 보인다.",
+    "also_see": []
+  },
+  "overnight": [
+    {
+      "headline": "OpenAI Codex, MIDI·음악 생성 기능 차단",
+      "lede": "오픈AI Codex에서 MIDI 표기법과 코드 생성을 통한 음악 작곡 작업이 거부되기 시작했다.",
+      "why_now": "저작권 리스크 관리 및 소프트웨어 개발 도구로의 기능 집중을 위해 작곡 연관 입출력을 제약했다.",
+      "kind": "announcement",
+      "source_name": "GitHub Issues",
+      "canonical_url": "https://github.com/openai/codex/issues/70477",
+      "published_at": "2026-12-24T20:02:13.000Z"
+    },
+    {
+      "headline": "구글, 보안 특화 다중 에이전트 Gemini Helium 발표",
+      "lede": "구글이 보안 취약점 패치 및 방어 업무를 수행하는 다중 에이전트 모델 Gemini Helium for cyber를 공개했다.",
+      "why_now": "기존 대형 모델 대비 절반의 비용으로 CWE-Bench v2 수준의 취약점 수정 성능을 달성했다.",
+      "kind": "release",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
+      "published_at": "2026-12-24T11:46:27.000Z"
+    },
+    {
+      "headline": "오픈AI, 프론티어 AI 감독 연방 기구 설립 촉구",
+      "lede": "샘 알트만 오픈AI CEO가 파괴적 위험 가능성이 있는 최상위 모델을 검증할 연방 감독 기구 설립을 요청했다.",
+      "why_now": "프론티어 모델 개발사에 대한 정부 차원의 안전 검증 체계를 제도화하려는 입장을 공식화했다.",
+      "kind": "announcement",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai",
+      "published_at": "2026-12-24T09:55:58.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "팀원과 AI 에이전트가 채널과 DM에서 함께 작업하는 오픈소스 셀프호스팅 협업 플랫폼이다.",
+      "why_now": "MCP 도구 연동과 브라우저 조작, 메모리 기능을 갖춘 에이전트 중심 슬랙 대체재를 구현했다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-25T01:15:54.000Z"
+    },
+    {
+      "headline": "KettuAI/Kettu",
+      "lede": "Claude Code, Codex 등 40개 이상의 코딩 에이전트를 한 화면에서 병렬 관리하는 워크스페이스다.",
+      "why_now": "다양한 개발 에이전트를 동시 가동하고 세션을 나란히 비교하며 작업 생산성을 높인다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/KettuAI/Kettu",
+      "published_at": "2026-12-25T01:11:05.000Z"
+    },
+    {
+      "headline": "infinitary-labs/infinitary-apps",
+      "lede": "여러 에이전트 크루를 구성해 개별 업무를 수행하는 데스크톱 및 모바일 연동 AI 스튜디오다.",
+      "why_now": "개인 작업 환경에 맞춘 멀티 에이전트 오케스트레이션 앱을 오픈소스로 제공한다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/infinitary-labs/infinitary-apps",
+      "published_at": "2026-12-25T01:15:55.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "lede": "16시간 동안 브라우저를 탐색해 참조 웹사이트의 외형과 동작을 재구현하는 에이전트 벤치마크다.",
+      "why_now": "소스 코드나 DB 접근 없이 단순 사용자 경험 수준의 탐색만으로 웹을 복제하는 성능을 최초로 평가한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.39766",
+      "published_at": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "lede": "에이전트의 대화 내역에서 필요한 정보를 정리·저장하는 전용 메모리 생성 모델 MemoraX W1을 제안한다.",
+      "why_now": "프롬프트에만 의존하던 기존 장기 메모리 관리의 불일치와 토큰 비용 문제를 해결한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.37536",
+      "published_at": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "headline": "Parallelizing Flows for One-Pass Action Generation",
+      "lede": "로봇 플로우 모델의 노이즈 제거 단계를 병렬화해 단일 포워드 패스로 고속 동작을 생성하는 기법이다.",
+      "why_now": "순차 노이즈 제거의 높은 연산 지연을 단일 패스 병렬 처리로 극복해 제어 반응성을 높인다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.37079",
+      "published_at": "2026-12-24T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "quanliew28/baremetal.llm",
+      "lede": "운영체제 없이 POCO F3 기기에서 Qwen3.5 모델을 베어메탈로 직접 부팅하는 Rust 커널이다.",
+      "why_now": "리눅스나 안드로이드 없이 엣지 모바일 칩셋에서 직접 LLM을 구동하는 기술적 시도를 보여준다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/quanliew28/baremetal.llm",
+      "published_at": "2026-12-25T00:17:22.000Z"
+    },
+    {
+      "headline": "Sudhendra/pretrain-index",
+      "lede": "프론티어 연구소 인프라와 354개 모델 사양을 그래프 형태로 구축한 사전학습 지식 베이스다.",
+      "why_now": "대규모 모델 전처리 및 사전학습 인프라 관련 데이터를 REST API 및 MCP 형식으로 정리했다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/Sudhendra/pretrain-index",
+      "published_at": "2026-12-24T22:58:28.000Z"
+    },
+    {
+      "headline": "RNA4219/NemoSand",
+      "lede": "동결된 언어모델 간에 서로 다른 토크나이저와 아키텍처의 Engram 메모리를 이식하는 프레임워크다.",
+      "why_now": "모델 재학습 없이 대형 모델의 조건부 메모리 블록만을 다른 미니 모델에 이식할 수 있다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/RNA4219/NemoSand",
+      "published_at": "2026-12-24T20:41:31.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "개발자 에이전트와 코드 리뷰 주도권의 변화",
+    "lede": "에이전트에게 자동 병합 권한을 부여하며 변하고 있는 코드 리뷰 현황을 조명한다.",
+    "why_now": "개발자가 직접 코드를 검토하던 방식에서 에이전트가 검수와 승인을 대행하는 흐름을 분석했다.",
+    "kind": "analysis",
+    "source_name": "Latent Space",
+    "canonical_url": "https://latent.space/p/greptile",
+    "published_at": "2026-12-24T19:22:22.000Z"
+  }
+}
