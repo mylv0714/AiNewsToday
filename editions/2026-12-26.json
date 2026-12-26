@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Seoul",
+  "reading_minutes": 8,
+  "one_liner": "메타 스마트글래스 판매 중단 판결과 함께 실시간 에이전트 및 베어메탈 추론 도구가 모였다.",
+  "quiet_night": false,
+  "hero": {
+    "headline": "네덜란드 법원, 메타 AI 글래스 판매 중단 명령",
+    "lede": "네덜란드 법원이 메타의 AI 스마트글래스 판매를 즉각 중단하고 촬영 영상의 AI 학습 활용을 금지했다.",
+    "why_now": "몰래 촬영 위험성과 프라이버시 침해를 이유로 하드웨어 유통과 데이터 수집에 사법 제동이 걸렸다.",
+    "kind": "announcement",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
+    "published_at": "2026-12-25T14:43:05.000Z",
+    "body": "네덜란드 법원은 메타 스마트글래스의 눈에 띄지 않는 디자인이 타인의 동의 없는 촬영을 용이하게 만든다고 판단했다. 또한 동의 없이 수집된 녹화본을 AI 모델 학습에 처리하는 행위 역시 유럽 프라이버시 규정 위반으로 명시했다. 판결에 따라 메타는 해당 지역 내 스마트글래스 판매를 중단해야 하며, 관련 수집 데이터의 학습 이용도 차단된다. AI 웨어러블 장치의 데이터 수집 방식에 대한 법적 규제가 실체화된 사례다.",
+    "also_see": []
+  },
+  "overnight": [
+    {
+      "headline": "OpenAI, ChatGPT 검색 개인화 적용 방식 공개",
+      "lede": "OpenAI가 메모리(Memory) 기능을 끈 상태에서도 위치 정보와 이전 대화 맥락이 웹 검색 결과에 영향을 준다고 설명했다.",
+      "why_now": "기본 대화 설정에서도 개인 데이터가 웹 검색 출처 선정과 답변 생성에 반영되는 메커니즘이 확정되었다.",
+      "kind": "announcement",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
+      "published_at": "2026-12-25T14:32:20.000Z"
+    },
+    {
+      "headline": "CMU, 실시간 컴퓨터 조작 프레임워크 FlashCUA 공개",
+      "lede": "카네기 멜론 대학교 연구진이 오픈 모델을 100밀리초 단위로 응답하는 실시간 컴퓨터 조작 에이전트로 전환하는 FlashCUA를 공개했다.",
+      "why_now": "별도 전용 학습 없이 기존 오픈 모델을 곧바로 실시간 에이전트 제어 루프에 연결할 수 있게 되었다.",
+      "kind": "release",
+      "source_name": "The Decoder",
+      "canonical_url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+      "published_at": "2026-12-25T19:35:47.000Z"
+    }
+  ],
+  "tools": [
+    {
+      "headline": "Pomerado/pomerado",
+      "lede": "웹사이트의 데이터 구조를 파악해 몇 분 만에 API 및 MCP 서버 형태로 변환하는 도구.",
+      "why_now": "에이전트가 접근하기 어려운 웹 인터페이스를 정형화된 MCP 도구로 빠르게 엮을 수 있다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/Pomerado/pomerado",
+      "published_at": "2026-12-25T22:43:28.000Z"
+    },
+    {
+      "headline": "StanislavV01/pdfctx",
+      "lede": "LLM 호출 없이 50밀리초 내에 문서 검색을 수행하는 에이전트용 로컬 MCP 서버.",
+      "why_now": "색인 시점의 토큰 비용 없이 정확도 높은 문서 검색 기능을 에이전트 파이프라인에 추가할 수 있다.",
+      "kind": "release",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/StanislavV01/pdfctx",
+      "published_at": "2026-12-25T21:29:53.000Z"
+    }
+  ],
+  "papers": [
+    {
+      "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "lede": "AI 에이전트가 프롬프트와 도구 연결 구조인 하네스(Harness)를 스스로 수정하고 개선할 수 있는지 진단하는 벤치마크.",
+      "why_now": "모델 가중치 재학습 없이 실행 환경 스캐폴딩 변경만으로 재귀적 자기 개선이 가능한지 검증한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.41450",
+      "published_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "headline": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "lede": "선형 재귀와 어텐션을 결합한 하이브리드 LLM에서 이전 KV 캐시 축출 시 무한 반복 오류가 발생하는 원인을 규명한 논문.",
+      "why_now": "긴 컨텍스트 서빙 시 어텐션 싱크 파괴 현상을 해결하기 위한 하이브리드 아키텍처 수정을 제안한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.32186",
+      "published_at": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "lede": "사용자 대화에 따라 요구사항이 수시로 변경되는 상황에서 코딩 에이전트의 기능 유지력을 측정하는 벤치마크.",
+      "why_now": "단발성 코드 완성이 아닌 지속적인 요구사항 수정 환경에서 에이전트의 실제 소프트웨어 개발 능력을 평가한다.",
+      "kind": "paper",
+      "source_name": "Hugging Face Papers",
+      "canonical_url": "https://arxiv.org/abs/2612.41291",
+      "published_at": "2026-12-25T00:00:00.000Z"
+    }
+  ],
+  "github": [
+    {
+      "headline": "quanliew28/baremetal.llm",
+      "lede": "리눅스나 안드로이드 OS 없이 스마트폰 부팅 직후 Qwen3.5를 직접 실행하는 Rust 커널 구현체.",
+      "why_now": "운영체제 오버헤드를 배제한 모바일 베어메탈 환경에서의 LLM 직접 추론 가능성을 보여준다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/quanliew28/baremetal.llm",
+      "published_at": "2026-12-26T00:57:21.000Z"
+    },
+    {
+      "headline": "erfanzar/inferrax",
+      "lede": "애플 실리콘 Metal 4.1 환경에서 95B MoE 모델을 23GiB RAM 수준으로 구동하는 Rust 추론 엔진.",
+      "why_now": "Mac 온디바이스 환경에서 대형 MoE 모델의 메모리 효율성과 추론 속도를 함께 극대화한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/erfanzar/inferrax",
+      "published_at": "2026-12-26T00:01:52.000Z"
+    },
+    {
+      "headline": "agentes-chat/agentes-chat",
+      "lede": "인간 워크스페이스 내에 AI 에이전트가 참여하여 MCP 도구와 브라우저 제어를 함께 수행하는 협업 플랫폼.",
+      "why_now": "단순 대화창을 넘어 권한 관리와 에이전트 루틴이 결합된 오픈소스 팀 협업 환경을 구현한다.",
+      "kind": "repo",
+      "source_name": "GitHub",
+      "canonical_url": "https://github.com/agentes-chat/agentes-chat",
+      "published_at": "2026-12-26T01:05:44.000Z"
+    }
+  ],
+  "if_time": {
+    "headline": "엔비디아, 3D 장면 생성 에이전트 nano-code2video 공개",
+    "lede": "엔비디아가 블렌더(Blender) 내부에서 물리학이 반영된 편집 가능 3D 장면을 코드로 생성하는 에이전트 오픈소스를 공개했다.",
+    "why_now": "에이전트 연산 수와 비용을 축소하면서 코드 기반 3D 비디오 생성 환경을 제공한다.",
+    "kind": "release",
+    "source_name": "The Decoder",
+    "canonical_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
+    "published_at": "2026-12-25T18:45:28.000Z"
+  }
+}
